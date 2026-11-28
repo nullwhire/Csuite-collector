@@ -2690,7 +2690,7 @@
       ],
       "ip": "50.116.87.93",
       "key": "equiperallysolucionatica.com.br",
-      "last_seen": "2026-10-31T10:44:45.839Z",
+      "last_seen": "2026-11-28T16:25:37.734Z",
       "queries": [
         "Q3a_adobe_html",
         "Q3b_utils_pdfviewer"
@@ -2700,14 +2700,16 @@
       "title": "PDF Viewer",
       "urls": [
         "https://equiperallysolucionatica.com.br/Adobe_Installer.html",
-        "http://equiperallysolucionatica.com.br/Adobe_Installer.html"
+        "http://equiperallysolucionatica.com.br/Adobe_Installer.html",
+        "https://equiperallysolucionatica.com.br/cgi-sys/suspendedpage.cgi"
       ],
       "uuids": [
         "01a185fb-d3f0-7257-abbf-e6e3829f8406",
         "01a18530-da2d-760d-ad8a-58456a489fd7",
         "01a18530-33d7-7474-ab33-3b5333108852",
         "01a18ae4-f207-702a-864c-8da733e70ba9",
-        "01a1918f-bf69-706b-8822-7d05ef5da5fb"
+        "01a1918f-bf69-706b-8822-7d05ef5da5fb",
+        "01a222f9-c672-7361-832e-836c2b8c55db"
       ]
     },
     "fdihub.com.ng": {
@@ -8112,8 +8114,8 @@
     }
   },
   "meta": {
-    "last_run": "2026-11-28T07:40:05Z",
-    "last_success": "2026-11-28T07:40:05Z",
-    "window_hours": 12
+    "last_run": "2026-11-28T19:56:28Z",
+    "last_success": "2026-11-28T19:56:28Z",
+    "window_hours": 14
   }
 }
