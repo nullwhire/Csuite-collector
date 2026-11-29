@@ -1988,7 +1988,7 @@
       ],
       "ip": "162.214.113.165",
       "key": "descubrecoinco.cl",
-      "last_seen": "2026-10-29T14:51:40.453Z",
+      "last_seen": "2026-11-29T16:24:15.358Z",
       "queries": [
         "Q3a_adobe_html",
         "Q3b_utils_pdfviewer"
@@ -2000,7 +2000,8 @@
         "https://descubrecoinco.cl/br/Adobe_Installer.html"
       ],
       "uuids": [
-        "01a18825-0e6a-7209-b1d8-4064aa856087"
+        "01a18825-0e6a-7209-b1d8-4064aa856087",
+        "01a2281e-f06d-721a-a35f-4451b58daf94"
       ]
     },
     "df888blog.com": {
@@ -2470,11 +2471,12 @@
         "delicious-lavender-d3g5m00l-dpbzbuxlvf1l.edgeone.dev",
         "quiet-chocolate-2godhi0v-dp2y2ma91wka.edgeone.dev",
         "shrill-teal-0u0jxypj-dp3l99qtpbab.edgeone.dev",
-        "devoted-silver-xjqbm3il-dp6ug7zsit4i.edgeone.dev"
+        "devoted-silver-xjqbm3il-dp6ug7zsit4i.edgeone.dev",
+        "fierce-sapphire-gvtqxr7m-dpnu5ruqwtrs.edgeone.dev"
       ],
       "ip": "43.174.246.29",
       "key": "edgeone.dev",
-      "last_seen": "2026-11-21T11:05:30.526Z",
+      "last_seen": "2026-11-29T15:41:01.438Z",
       "queries": [
         "Q3b_utils_pdfviewer"
       ],
@@ -2496,7 +2498,8 @@
         "01a1fbe5-2b5c-75f9-9a97-896eb02c97d6",
         "01a1fb8e-313c-715c-8575-1af6e7dc8fd6",
         "01a1fdc8-156d-72de-a230-c2b21ca4b078",
-        "01a1fdc4-30ce-701e-a5c4-0d7ccf24f475"
+        "01a1fdc4-30ce-701e-a5c4-0d7ccf24f475",
+        "01a227f7-6325-701b-bfc9-5df9a30b183b"
       ]
     },
     "edynor.com": {
@@ -4779,6 +4782,31 @@
         "01a10ef8-db97-748e-a7e2-a682e5ad40bb"
       ]
     },
+    "manuel55m.github.io": {
+      "asn": "AS54113",
+      "confidence": "medium",
+      "first_run": "2026-11-29T20:26:47Z",
+      "first_seen": "2026-11-29T13:06:27.166Z",
+      "hosts": [
+        "manuel55m.github.io"
+      ],
+      "ip": "185.199.109.153",
+      "key": "manuel55m.github.io",
+      "last_seen": "2026-11-29T16:47:49.114Z",
+      "queries": [
+        "Q3b_utils_pdfviewer"
+      ],
+      "scope": "host",
+      "status": "new",
+      "title": "PDF Viewer",
+      "urls": [
+        "https://manuel55m.github.io/DBPRfloridaproject/"
+      ],
+      "uuids": [
+        "01a22834-8198-7412-a5a5-253ac25c2c6d",
+        "01a22769-b2a3-777e-bd66-a070d0637e7d"
+      ]
+    },
     "marycar.com.br": {
       "asn": "AS53038",
       "confidence": "medium",
@@ -7012,7 +7040,7 @@
       ],
       "ip": "217.160.0.108",
       "key": "strutsupportsystems.com",
-      "last_seen": "2026-10-15T10:17:32.409Z",
+      "last_seen": "2026-11-29T19:23:18.990Z",
       "queries": [
         "Q3a_adobe_html",
         "Q3b_utils_pdfviewer"
@@ -8114,8 +8142,8 @@
     }
   },
   "meta": {
-    "last_run": "2026-11-29T07:17:12Z",
-    "last_success": "2026-11-29T07:17:12Z",
-    "window_hours": 13
+    "last_run": "2026-11-29T20:26:47Z",
+    "last_success": "2026-11-29T20:26:47Z",
+    "window_hours": 15
   }
 }
