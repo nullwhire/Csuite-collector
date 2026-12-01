@@ -391,6 +391,31 @@
         "01a13f53-4b63-7159-9137-9e7bea9d3cb4"
       ]
     },
+    "adobreadrzec.pages.dev": {
+      "asn": "AS13335",
+      "confidence": "high",
+      "first_run": "2026-12-01T01:53:06Z",
+      "first_seen": "2026-12-01T00:22:16.397Z",
+      "hosts": [
+        "adobreadrzec.pages.dev"
+      ],
+      "ip": "188.114.96.3",
+      "key": "adobreadrzec.pages.dev",
+      "last_seen": "2026-12-01T00:22:16.397Z",
+      "queries": [
+        "Q3a_adobe_html",
+        "Q3b_utils_pdfviewer"
+      ],
+      "scope": "host",
+      "status": "new",
+      "title": "PDF Viewer",
+      "urls": [
+        "https://adobreadrzec.pages.dev/"
+      ],
+      "uuids": [
+        "01a22efa-a473-732c-8245-ee1457be1e24"
+      ]
+    },
     "adozec.pages.dev": {
       "asn": "AS13335",
       "confidence": "high",
@@ -463,6 +488,30 @@
       ],
       "uuids": [
         "01a14003-e7c2-747e-acb9-56f3a24b6c42"
+      ]
+    },
+    "agradeal.shop": {
+      "asn": "AS31898",
+      "confidence": "medium",
+      "first_run": "2026-12-01T01:53:06Z",
+      "first_seen": "2026-11-30T18:03:16.404Z",
+      "hosts": [
+        "agradeal.shop"
+      ],
+      "ip": "66.116.239.171",
+      "key": "agradeal.shop",
+      "last_seen": "2026-11-30T18:03:16.404Z",
+      "queries": [
+        "Q3b_utils_pdfviewer"
+      ],
+      "scope": "host",
+      "status": "new",
+      "title": "PDF Viewer",
+      "urls": [
+        "https://agradeal.shop/adobeacrobat.html"
+      ],
+      "uuids": [
+        "01a22d9f-f533-754a-9119-2a7946039fe2"
       ]
     },
     "airconalgarve.com": {
@@ -580,7 +629,7 @@
       ],
       "ip": "134.209.89.137",
       "key": "alma-stores.com",
-      "last_seen": "2026-11-24T10:56:56.275Z",
+      "last_seen": "2026-11-30T12:50:02.449Z",
       "queries": [
         "Q3b_utils_pdfviewer"
       ],
@@ -596,7 +645,8 @@
         "01a20b14-60f6-70f3-addf-b6360987c9a3",
         "01a20ae9-3f1c-72a0-b86d-76899a5eb081",
         "01a20d33-8316-73c8-bcc1-e30fcbc52911",
-        "01a20cfc-4851-73b8-9bf3-0b2e27fad13d"
+        "01a20cfc-4851-73b8-9bf3-0b2e27fad13d",
+        "01a22c81-3979-75b0-9e5c-b12ea1251f8c"
       ]
     },
     "amanah-associates.com": {
@@ -710,7 +760,7 @@
       ],
       "ip": "107.180.112.112",
       "key": "amnesiacuracao.com",
-      "last_seen": "2026-11-20T19:22:22.723Z",
+      "last_seen": "2026-11-30T16:01:16.823Z",
       "queries": [
         "Q3b_utils_pdfviewer"
       ],
@@ -1394,7 +1444,7 @@
       ],
       "ip": "216.198.79.67",
       "key": "browardcourtpdf-viewer.vercel.app",
-      "last_seen": "2026-11-21T11:47:20.695Z",
+      "last_seen": "2026-11-30T13:44:13.403Z",
       "queries": [
         "Q3b_utils_pdfviewer"
       ],
@@ -1843,7 +1893,7 @@
       ],
       "ip": "64.29.17.131",
       "key": "csrdrywallss.vercel.app",
-      "last_seen": "2026-11-25T09:51:42.743Z",
+      "last_seen": "2026-11-30T16:04:01.104Z",
       "queries": [
         "Q3b_utils_pdfviewer"
       ],
@@ -2715,6 +2765,30 @@
         "01a222f9-c672-7361-832e-836c2b8c55db"
       ]
     },
+    "equipodeortopedia.com.mx": {
+      "asn": "AS32475",
+      "confidence": "medium",
+      "first_run": "2026-12-01T01:53:06Z",
+      "first_seen": "2026-11-30T16:19:46.387Z",
+      "hosts": [
+        "equipodeortopedia.com.mx"
+      ],
+      "ip": "96.127.174.30",
+      "key": "equipodeortopedia.com.mx",
+      "last_seen": "2026-11-30T16:19:46.387Z",
+      "queries": [
+        "Q3a_adobe_html"
+      ],
+      "scope": "host",
+      "status": "new",
+      "title": "404 Not Found",
+      "urls": [
+        "https://equipodeortopedia.com.mx/br/Adobe_Installer.html"
+      ],
+      "uuids": [
+        "01a22d41-28f8-76de-8949-7bf7b4d8580c"
+      ]
+    },
     "fdihub.com.ng": {
       "asn": "AS329278",
       "confidence": "medium",
@@ -2898,7 +2972,7 @@
       ],
       "ip": "216.198.79.131",
       "key": "flhealthlicense-three.vercel.app",
-      "last_seen": "2026-11-19T21:38:57.352Z",
+      "last_seen": "2026-11-30T23:03:31.059Z",
       "queries": [
         "Q3b_utils_pdfviewer"
       ],
@@ -2917,7 +2991,8 @@
         "01a187c5-03ea-733b-bd4b-b1ee038988eb",
         "01a18a8b-d57c-7272-8d88-9b6387bc93f0",
         "01a1e95e-ba0c-73ef-8fa5-50acf92fe8a3",
-        "01a1f5bf-4a93-70ca-9e72-ed2e10cbdb6f"
+        "01a1f5bf-4a93-70ca-9e72-ed2e10cbdb6f",
+        "01a22eb2-dff1-74bd-ab89-5fa0ea823af2"
       ]
     },
     "flhealthlicense.vercel.app": {
@@ -6044,7 +6119,7 @@
       ],
       "ip": "66.225.221.122",
       "key": "pomarosahotel.com",
-      "last_seen": "2026-11-20T19:21:55.934Z",
+      "last_seen": "2026-11-30T16:01:10.085Z",
       "queries": [
         "Q3a_adobe_html",
         "Q3b_utils_pdfviewer"
@@ -6090,6 +6165,30 @@
       ],
       "uuids": [
         "01a16b81-f9c6-756c-b658-7357b2bc84b4"
+      ]
+    },
+    "prathmesh.com": {
+      "asn": "AS31898",
+      "confidence": "medium",
+      "first_run": "2026-12-01T01:53:06Z",
+      "first_seen": "2026-11-30T17:07:14.932Z",
+      "hosts": [
+        "prathmesh.com"
+      ],
+      "ip": "192.185.166.2",
+      "key": "prathmesh.com",
+      "last_seen": "2026-11-30T17:07:14.932Z",
+      "queries": [
+        "Q3b_utils_pdfviewer"
+      ],
+      "scope": "host",
+      "status": "new",
+      "title": "PDF Viewer",
+      "urls": [
+        "https://prathmesh.com/quote/Castio.html"
+      ],
+      "uuids": [
+        "01a22d6c-a81a-7769-9e65-c2f4548424a0"
       ]
     },
     "prsnrw.de": {
@@ -7041,7 +7140,7 @@
       ],
       "ip": "217.160.0.108",
       "key": "strutsupportsystems.com",
-      "last_seen": "2026-11-30T01:22:11.871Z",
+      "last_seen": "2026-11-30T22:12:32.541Z",
       "queries": [
         "Q3a_adobe_html",
         "Q3b_utils_pdfviewer"
@@ -7720,7 +7819,7 @@
       ],
       "ip": "103.153.183.114",
       "key": "viewsdocus.sbs",
-      "last_seen": "2026-11-30T06:40:38.241Z",
+      "last_seen": "2026-11-30T16:46:32.798Z",
       "queries": [
         "Q3b_utils_pdfviewer"
       ],
@@ -7732,7 +7831,9 @@
       ],
       "uuids": [
         "01a22b2f-03c4-763c-b8aa-8fc5bfdc4b6a",
-        "01a22b27-c1d7-7580-8c4c-6680e8182cdf"
+        "01a22b27-c1d7-7580-8c4c-6680e8182cdf",
+        "01a22d59-b2ae-7258-bb2d-0f013e335884",
+        "01a22c8e-5e95-730b-8e0a-59032784f58d"
       ]
     },
     "vnzservers.com": {
@@ -7991,6 +8092,32 @@
         "01a1b281-5a45-7649-80ef-154a1bc79b00"
       ]
     },
+    "yilmazlarinox.com": {
+      "asn": "AS50941",
+      "confidence": "medium",
+      "first_run": "2026-12-01T01:53:06Z",
+      "first_seen": "2026-11-30T16:19:29.310Z",
+      "hosts": [
+        "www.yilmazlarinox.com"
+      ],
+      "ip": "178.18.193.159",
+      "key": "yilmazlarinox.com",
+      "last_seen": "2026-12-01T01:02:58.804Z",
+      "queries": [
+        "Q3b_utils_pdfviewer"
+      ],
+      "scope": "host",
+      "status": "new",
+      "title": "PDF Viewer",
+      "urls": [
+        "https://www.yilmazlarinox.com/B&B/Insurance.html"
+      ],
+      "uuids": [
+        "01a22f20-3e5f-73bf-b3b1-c122eb923132",
+        "01a22d40-fd9c-730f-a57a-bd3bef833cea",
+        "01a22d40-fa43-716e-96a7-09b65b9131b6"
+      ]
+    },
     "yonataxi.at": {
       "asn": "AS31898",
       "confidence": "low",
@@ -8168,8 +8295,8 @@
     }
   },
   "meta": {
-    "last_run": "2026-11-30T08:07:36Z",
-    "last_success": "2026-11-30T08:07:36Z",
-    "window_hours": 13
+    "last_run": "2026-12-01T01:53:06Z",
+    "last_success": "2026-12-01T01:53:06Z",
+    "window_hours": 19
   }
 }
