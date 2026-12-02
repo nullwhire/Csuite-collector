@@ -2003,6 +2003,30 @@
         "01a1e840-6f99-744a-8ffb-3f855dbbb088"
       ]
     },
+    "delmarsantos.com": {
+      "asn": "AS31898",
+      "confidence": "medium",
+      "first_run": "2026-12-02T02:10:02Z",
+      "first_seen": "2026-12-02T01:36:18.731Z",
+      "hosts": [
+        "delmarsantos.com"
+      ],
+      "ip": "192.185.116.130",
+      "key": "delmarsantos.com",
+      "last_seen": "2026-12-02T01:36:18.731Z",
+      "queries": [
+        "Q3b_utils_pdfviewer"
+      ],
+      "scope": "host",
+      "status": "new",
+      "title": "PDF Viewer",
+      "urls": [
+        "https://delmarsantos.com/pp/post.html"
+      ],
+      "uuids": [
+        "01a23465-164d-7332-ba56-c75f5a7451d1"
+      ]
+    },
     "dermapurity.in": {
       "asn": "AS204800",
       "confidence": "medium",
@@ -2224,6 +2248,30 @@
         "01a16d33-d6b7-747c-8b67-621765b40dda",
         "01a16da7-0701-72b8-99d2-5592c0b8882d",
         "01a186b4-de54-77bd-9a87-edc2380de8fc"
+      ]
+    },
+    "doccshub.com": {
+      "asn": "AS13335",
+      "confidence": "medium",
+      "first_run": "2026-12-02T02:10:02Z",
+      "first_seen": "2026-12-01T14:51:15.985Z",
+      "hosts": [
+        "doccshub.com"
+      ],
+      "ip": "172.67.180.71",
+      "key": "doccshub.com",
+      "last_seen": "2026-12-01T14:51:15.985Z",
+      "queries": [
+        "Q3b_utils_pdfviewer"
+      ],
+      "scope": "host",
+      "status": "new",
+      "title": "PDF Viewer",
+      "urls": [
+        "https://doccshub.com/veronica/"
+      ],
+      "uuids": [
+        "01a23216-7037-75bd-b7bb-3de2a174adaf"
       ]
     },
     "docprivates.shop": {
@@ -3005,7 +3053,7 @@
       ],
       "ip": "216.198.79.131",
       "key": "flhealthlicense.vercel.app",
-      "last_seen": "2026-11-11T00:06:49.394Z",
+      "last_seen": "2026-12-01T15:46:15.867Z",
       "queries": [
         "Q3b_utils_pdfviewer"
       ],
@@ -3417,6 +3465,30 @@
       ],
       "uuids": [
         "01a1af40-3a47-758a-949c-510099edfa30"
+      ]
+    },
+    "gmsiddeshwara.com": {
+      "asn": "AS46606",
+      "confidence": "medium",
+      "first_run": "2026-12-02T02:10:02Z",
+      "first_seen": "2026-12-01T07:25:28.054Z",
+      "hosts": [
+        "gmsiddeshwara.com"
+      ],
+      "ip": "199.79.62.20",
+      "key": "gmsiddeshwara.com",
+      "last_seen": "2026-12-01T07:25:28.054Z",
+      "queries": [
+        "Q3b_utils_pdfviewer"
+      ],
+      "scope": "host",
+      "status": "new",
+      "title": "PDF Viewer",
+      "urls": [
+        "https://gmsiddeshwara.com/aa/"
+      ],
+      "uuids": [
+        "01a2307e-6a05-767f-8849-43d3810b745e"
       ]
     },
     "googleapis.com": {
@@ -4434,7 +4506,7 @@
       ],
       "ip": "157.66.191.8",
       "key": "klubtourism.com",
-      "last_seen": "2026-11-11T14:46:36.337Z",
+      "last_seen": "2026-12-01T15:07:00.304Z",
       "queries": [
         "Q3b_utils_pdfviewer"
       ],
@@ -4449,7 +4521,8 @@
       "uuids": [
         "01a1c81f-7730-71bf-9e1e-05c32eff82cf",
         "01a1ca28-a452-77bf-abe3-d41b22e1aa6e",
-        "01a1cb13-0f02-7038-aeb1-2fc25cd39219"
+        "01a1cb13-0f02-7038-aeb1-2fc25cd39219",
+        "01a23224-d32d-71b8-993d-b7728e7af3a7"
       ]
     },
     "kunishe.com": {
@@ -4578,6 +4651,30 @@
         "01a15c08-1064-7028-99a2-84a3c295f459",
         "01a1ea3e-220d-73bb-a20c-77db89744ff9",
         "01a1ea3d-5ba6-73b9-9cdd-2c7db90c2a1c"
+      ]
+    },
+    "lakecityrmc.com": {
+      "asn": "AS44901",
+      "confidence": "medium",
+      "first_run": "2026-12-02T02:10:02Z",
+      "first_seen": "2026-12-01T13:00:35.002Z",
+      "hosts": [
+        "lakecityrmc.com"
+      ],
+      "ip": "185.196.101.36",
+      "key": "lakecityrmc.com",
+      "last_seen": "2026-12-01T13:00:35.002Z",
+      "queries": [
+        "Q3b_utils_pdfviewer"
+      ],
+      "scope": "host",
+      "status": "new",
+      "title": "PDF Viewer",
+      "urls": [
+        "https://lakecityrmc.com/house/Castio.html"
+      ],
+      "uuids": [
+        "01a231b1-3bfc-75fd-9147-c183f745a069"
       ]
     },
     "lamanuelamezcal.com": {
@@ -5147,6 +5244,55 @@
         "01a1d3b4-9d84-72cb-b0de-b02abd51510d"
       ]
     },
+    "mondherghali.cfd": {
+      "asn": "AS13335",
+      "confidence": "medium",
+      "first_run": "2026-12-02T02:10:02Z",
+      "first_seen": "2026-12-01T18:44:23.100Z",
+      "hosts": [
+        "mondherghali.cfd"
+      ],
+      "ip": "188.114.96.3",
+      "key": "mondherghali.cfd",
+      "last_seen": "2026-12-01T18:44:23.100Z",
+      "queries": [
+        "Q3b_utils_pdfviewer"
+      ],
+      "scope": "host",
+      "status": "new",
+      "title": "PDF Viewer",
+      "urls": [
+        "https://mondherghali.cfd/home/en/index.html"
+      ],
+      "uuids": [
+        "01a232eb-fb75-70cd-ba95-c92e89ab0e76"
+      ]
+    },
+    "mondryandmondrylaw.com": {
+      "asn": "AS32475",
+      "confidence": "medium",
+      "first_run": "2026-12-02T02:10:02Z",
+      "first_seen": "2026-12-01T15:52:34.576Z",
+      "hosts": [
+        "www.mondryandmondrylaw.com"
+      ],
+      "ip": "184.154.70.198",
+      "key": "mondryandmondrylaw.com",
+      "last_seen": "2026-12-02T01:04:50.480Z",
+      "queries": [
+        "Q3b_utils_pdfviewer"
+      ],
+      "scope": "host",
+      "status": "new",
+      "title": "PDF Viewer",
+      "urls": [
+        "https://www.mondryandmondrylaw.com/document/"
+      ],
+      "uuids": [
+        "01a23448-4a01-777f-8f70-a077aabee3cf",
+        "01a2324e-b09d-73cb-9f10-c4190f7ff60f"
+      ]
+    },
     "monosignawordis.site": {
       "asn": "AS13335",
       "confidence": "medium",
@@ -5703,6 +5849,31 @@
       ],
       "uuids": [
         "01a18aa0-4e0e-705c-abb8-8365e2e310a6"
+      ]
+    },
+    "oilmarkgroup.com": {
+      "asn": "AS46606",
+      "confidence": "medium",
+      "first_run": "2026-12-02T02:10:02Z",
+      "first_seen": "2026-12-01T16:57:40.046Z",
+      "hosts": [
+        "oilmarkgroup.com"
+      ],
+      "ip": "162.241.85.201",
+      "key": "oilmarkgroup.com",
+      "last_seen": "2026-12-02T01:03:05.417Z",
+      "queries": [
+        "Q3b_utils_pdfviewer"
+      ],
+      "scope": "host",
+      "status": "new",
+      "title": "PDF Viewer",
+      "urls": [
+        "https://oilmarkgroup.com/Adobe.html"
+      ],
+      "uuids": [
+        "01a23446-a5f0-704b-ae31-4427c5032a40",
+        "01a2328a-4491-75e7-b730-bdce38af6acb"
       ]
     },
     "old-glitter-406c.idomnich.workers.dev": {
@@ -7140,7 +7311,7 @@
       ],
       "ip": "217.160.0.108",
       "key": "strutsupportsystems.com",
-      "last_seen": "2026-11-30T22:12:32.541Z",
+      "last_seen": "2026-12-01T08:45:17.629Z",
       "queries": [
         "Q3a_adobe_html",
         "Q3b_utils_pdfviewer"
@@ -7148,7 +7319,8 @@
       "status": "new",
       "title": "PDF Viewer",
       "urls": [
-        "https://strutsupportsystems.com/Adobe_Installer.html"
+        "https://strutsupportsystems.com/Adobe_Installer.html",
+        "http://strutsupportsystems.com/Adobe_Installer.html"
       ],
       "uuids": [
         "01a0f291-65a7-769a-aa9c-e9b6587a450c",
@@ -7819,7 +7991,7 @@
       ],
       "ip": "103.153.183.114",
       "key": "viewsdocus.sbs",
-      "last_seen": "2026-11-30T16:46:32.798Z",
+      "last_seen": "2026-12-01T13:28:24.146Z",
       "queries": [
         "Q3b_utils_pdfviewer"
       ],
@@ -7833,7 +8005,9 @@
         "01a22b2f-03c4-763c-b8aa-8fc5bfdc4b6a",
         "01a22b27-c1d7-7580-8c4c-6680e8182cdf",
         "01a22d59-b2ae-7258-bb2d-0f013e335884",
-        "01a22c8e-5e95-730b-8e0a-59032784f58d"
+        "01a22c8e-5e95-730b-8e0a-59032784f58d",
+        "01a231ca-a9f5-7549-87ce-596a6b047077",
+        "01a23116-79a2-706f-ad8e-aa92f3b6dc58"
       ]
     },
     "vnzservers.com": {
@@ -8102,7 +8276,7 @@
       ],
       "ip": "178.18.193.159",
       "key": "yilmazlarinox.com",
-      "last_seen": "2026-12-01T01:02:58.804Z",
+      "last_seen": "2026-12-01T04:47:48.735Z",
       "queries": [
         "Q3b_utils_pdfviewer"
       ],
@@ -8115,7 +8289,8 @@
       "uuids": [
         "01a22f20-3e5f-73bf-b3b1-c122eb923132",
         "01a22d40-fd9c-730f-a57a-bd3bef833cea",
-        "01a22d40-fa43-716e-96a7-09b65b9131b6"
+        "01a22d40-fa43-716e-96a7-09b65b9131b6",
+        "01a22fee-0668-730a-b93e-61712a97f24c"
       ]
     },
     "yonataxi.at": {
@@ -8295,8 +8470,8 @@
     }
   },
   "meta": {
-    "last_run": "2026-12-01T01:53:06Z",
-    "last_success": "2026-12-01T01:53:06Z",
-    "window_hours": 19
+    "last_run": "2026-12-02T02:10:02Z",
+    "last_success": "2026-12-02T02:10:02Z",
+    "window_hours": 26
   }
 }
