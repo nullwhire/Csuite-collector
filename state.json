@@ -93,7 +93,7 @@
       ],
       "ip": "45.158.14.34",
       "key": "5myerhizmetleri.com",
-      "last_seen": "2026-11-26T04:31:08.708Z",
+      "last_seen": "2026-12-03T12:01:38.546Z",
       "queries": [
         "Q3a_adobe_html",
         "Q3b_utils_pdfviewer"
@@ -106,7 +106,8 @@
       ],
       "uuids": [
         "01a2161e-b2fe-7721-9874-ef004007feb7",
-        "01a2155f-aa77-7046-8df2-1353fa312f37"
+        "01a2155f-aa77-7046-8df2-1353fa312f37",
+        "01a23bc7-f56e-759f-91df-2a70a208fba5"
       ]
     },
     "abenetgeneralservices.ca": {
@@ -524,7 +525,7 @@
       ],
       "ip": "204.11.59.228",
       "key": "airconalgarve.com",
-      "last_seen": "2026-11-19T05:35:56.283Z",
+      "last_seen": "2026-12-04T05:14:02.273Z",
       "queries": [
         "Q1c_icon"
       ],
@@ -533,11 +534,13 @@
       "title": "e-sign",
       "urls": [
         "https://airconalgarve.com/ftx/ex1ygo-1792557274-3057a9d82bed/",
-        "https://airconalgarve.com/ftx/3rzgkh-1795066522-ca8e91149bea/"
+        "https://airconalgarve.com/ftx/3rzgkh-1795066522-ca8e91149bea/",
+        "https://airconalgarve.com/ftx/merwu6-1796361233-daf3e9fe9545/"
       ],
       "uuids": [
         "01a15cbd-4b2a-71fa-8dd1-821a68b65ede",
-        "01a1f24d-64ce-7092-97ee-2fdd1035b78c"
+        "01a1f24d-64ce-7092-97ee-2fdd1035b78c",
+        "01a23f79-1e46-7779-8cc7-9ed8ff728649"
       ]
     },
     "aligra.net": {
@@ -1361,7 +1364,7 @@
       ],
       "ip": "216.198.79.131",
       "key": "browardcountyccourtpdf-viewer.vercel.app",
-      "last_seen": "2026-11-23T17:14:28.177Z",
+      "last_seen": "2026-12-03T16:48:06.012Z",
       "queries": [
         "Q3b_utils_pdfviewer"
       ],
@@ -1374,7 +1377,10 @@
       "uuids": [
         "01a1ee05-4398-762f-86b6-5e23c13d0435",
         "01a1f155-4781-7186-ac4d-3e194a2d9552",
-        "01a20966-c87d-703c-9efc-19d56e0b642a"
+        "01a20966-c87d-703c-9efc-19d56e0b642a",
+        "01a23cce-1147-72a9-bcfa-9787cad77985",
+        "01a23cce-13d7-70bb-ba30-0270622c42e1",
+        "01a23c01-4d50-705f-aafd-05c443031d92"
       ]
     },
     "browardcountypdf-viewer.vercel.app": {
@@ -2492,7 +2498,7 @@
       ],
       "ip": "103.168.67.72",
       "key": "doucuments.sbs",
-      "last_seen": "2026-12-03T04:48:59.677Z",
+      "last_seen": "2026-12-03T20:33:24.658Z",
       "queries": [
         "Q3b_utils_pdfviewer"
       ],
@@ -2505,7 +2511,11 @@
       ],
       "uuids": [
         "01a23a3b-c119-70b1-953b-d4a7221548f3",
-        "01a23a36-208b-753e-88f5-a86d64403f6b"
+        "01a23a36-208b-753e-88f5-a86d64403f6b",
+        "01a23d9c-35cb-7181-8c1f-0a69de1c26cd",
+        "01a23c50-395d-7399-8574-559c8d71cd78",
+        "01a23c02-5afb-723c-8fcb-b277f7ad7625",
+        "01a23bf5-3ea6-72b0-b224-8802b7ff3660"
       ]
     },
     "dupintt.com": {
@@ -2911,6 +2921,31 @@
         "01a1a2f1-7c13-71a0-a3d1-76bd29e1fabb",
         "01a1ace5-d7dd-705a-8fcb-d2a163c5ff19",
         "01a1ac5f-ea08-7394-94f5-c7a90381cab4"
+      ]
+    },
+    "file-viewer.best": {
+      "asn": "AS22612",
+      "confidence": "medium",
+      "first_run": "2026-12-04T07:50:55Z",
+      "first_seen": "2026-12-03T21:42:59.908Z",
+      "hosts": [
+        "file-viewer.best"
+      ],
+      "ip": "66.29.148.149",
+      "key": "file-viewer.best",
+      "last_seen": "2026-12-03T23:22:05.130Z",
+      "queries": [
+        "Q3b_utils_pdfviewer"
+      ],
+      "scope": "host",
+      "status": "new",
+      "title": "PDF Viewer",
+      "urls": [
+        "https://file-viewer.best/adobes/"
+      ],
+      "uuids": [
+        "01a23e36-f09b-775c-80d5-adbd78ded042",
+        "01a23ddc-3722-763a-bca7-49ca36a0c58b"
       ]
     },
     "files-pdf-reader.com": {
@@ -4124,6 +4159,54 @@
         "01a1c1bf-bffb-755b-a6c8-14acd277596c"
       ]
     },
+    "imstudies.com": {
+      "asn": "AS24940",
+      "confidence": "medium",
+      "first_run": "2026-12-04T07:50:55Z",
+      "first_seen": "2026-12-03T22:14:14.043Z",
+      "hosts": [
+        "imstudies.com"
+      ],
+      "ip": "195.201.164.48",
+      "key": "imstudies.com",
+      "last_seen": "2026-12-03T22:14:14.043Z",
+      "queries": [
+        "Q3b_utils_pdfviewer"
+      ],
+      "scope": "host",
+      "status": "new",
+      "title": "PDF Viewer",
+      "urls": [
+        "https://imstudies.com/scansafe/Safefile.html"
+      ],
+      "uuids": [
+        "01a23df8-a8cd-7549-94f8-08507712c088"
+      ]
+    },
+    "imultisolutions.com": {
+      "asn": "AS201200",
+      "confidence": "medium",
+      "first_run": "2026-12-04T07:50:55Z",
+      "first_seen": "2026-12-03T15:31:01.025Z",
+      "hosts": [
+        "imultisolutions.com"
+      ],
+      "ip": "185.45.66.115",
+      "key": "imultisolutions.com",
+      "last_seen": "2026-12-03T15:31:01.025Z",
+      "queries": [
+        "Q3b_utils_pdfviewer"
+      ],
+      "scope": "host",
+      "status": "new",
+      "title": "PDF Viewer",
+      "urls": [
+        "https://imultisolutions.com/main-adobe/Installers_rs64-rn.html"
+      ],
+      "uuids": [
+        "01a23c86-fc55-703e-9138-e18a29ceead2"
+      ]
+    },
     "index-catty-neww.vercel.app": {
       "asn": "AS16509",
       "confidence": "medium",
@@ -4265,6 +4348,31 @@
         "01a1f7d2-0672-749e-ab85-b8ad43ed9a86"
       ]
     },
+    "institutoinfantil.com.br": {
+      "asn": "AS31898",
+      "confidence": "medium",
+      "first_run": "2026-12-04T07:50:55Z",
+      "first_seen": "2026-12-04T01:04:59.308Z",
+      "hosts": [
+        "institutoinfantil.com.br"
+      ],
+      "ip": "108.179.253.168",
+      "key": "institutoinfantil.com.br",
+      "last_seen": "2026-12-04T01:24:22.097Z",
+      "queries": [
+        "Q3b_utils_pdfviewer"
+      ],
+      "scope": "host",
+      "status": "new",
+      "title": "PDF Viewer",
+      "urls": [
+        "https://institutoinfantil.com.br/wp-admin/acrbtinstall.html"
+      ],
+      "uuids": [
+        "01a23ea6-e193-7426-924e-21d0c567198b",
+        "01a23e95-236f-76ce-a7a6-2d600aea3d2a"
+      ]
+    },
     "ivegx.click": {
       "asn": "AS13335",
       "confidence": "medium",
@@ -4371,7 +4479,7 @@
       ],
       "ip": "186.250.244.98",
       "key": "jornaldapraia.net",
-      "last_seen": "2026-11-24T14:36:14.979Z",
+      "last_seen": "2026-12-04T05:39:37.525Z",
       "queries": [
         "Q3a_adobe_html",
         "Q3b_utils_pdfviewer"
@@ -5831,6 +5939,31 @@
         "01a15771-5df0-7728-ac9c-02879c532f77"
       ]
     },
+    "notjuststorys.com": {
+      "asn": "AS31898",
+      "confidence": "medium",
+      "first_run": "2026-12-04T07:50:55Z",
+      "first_seen": "2026-12-03T13:56:50.633Z",
+      "hosts": [
+        "notjuststorys.com"
+      ],
+      "ip": "192.185.139.253",
+      "key": "notjuststorys.com",
+      "last_seen": "2026-12-04T01:07:17.015Z",
+      "queries": [
+        "Q3b_utils_pdfviewer"
+      ],
+      "scope": "host",
+      "status": "new",
+      "title": "PDF Viewer",
+      "urls": [
+        "https://notjuststorys.com/adb/index.html"
+      ],
+      "uuids": [
+        "01a23e97-3b98-75df-99ae-728ec2180d02",
+        "01a23c31-7236-723b-9d2d-bbd83fba1688"
+      ]
+    },
     "nwrentalstores.com": {
       "asn": "AS16713",
       "confidence": "medium",
@@ -7167,6 +7300,31 @@
         "01a1a7ef-22b0-74c9-8ee6-030bc5036798"
       ]
     },
+    "southportlinks.co.uk": {
+      "asn": "AS12488",
+      "confidence": "medium",
+      "first_run": "2026-12-04T07:50:55Z",
+      "first_seen": "2026-12-03T15:44:59.571Z",
+      "hosts": [
+        "southportlinks.co.uk"
+      ],
+      "ip": "185.199.220.63",
+      "key": "southportlinks.co.uk",
+      "last_seen": "2026-12-03T15:51:27.697Z",
+      "queries": [
+        "Q3b_utils_pdfviewer"
+      ],
+      "scope": "host",
+      "status": "new",
+      "title": "PDF Viewer",
+      "urls": [
+        "https://southportlinks.co.uk/Adobe_Installer"
+      ],
+      "uuids": [
+        "01a23c9a-6657-714c-b4d0-d96366f28d34",
+        "01a23c94-762c-77b3-a541-cb93853bea13"
+      ]
+    },
     "sreekrishnabuilders.com": {
       "asn": "AS31898",
       "confidence": "medium",
@@ -8105,7 +8263,7 @@
       ],
       "ip": "162.241.218.217",
       "key": "whisperingjessie.com",
-      "last_seen": "2026-10-21T04:46:23.978Z",
+      "last_seen": "2026-12-03T20:05:44.295Z",
       "queries": [
         "Q1c_icon"
       ],
@@ -8113,11 +8271,13 @@
       "title": "e-sign",
       "urls": [
         "https://whisperingjessie.com/ftx/om8ed4-1790761233-641f025b68d2/",
-        "https://whisperingjessie.com/ftx/8phj1r-1792557977-13f076837966/"
+        "https://whisperingjessie.com/ftx/8phj1r-1792557977-13f076837966/",
+        "https://whisperingjessie.com/ftx/av60io-1796328338-ed426927cdb0/"
       ],
       "uuids": [
         "01a0f1af-e24b-73a8-90eb-da052110e4df",
-        "01a15cc8-04b7-71f5-99fc-4a315562ef1b"
+        "01a15cc8-04b7-71f5-99fc-4a315562ef1b",
+        "01a23d83-1a7c-7532-a639-800b06cc6a34"
       ]
     },
     "winnersvoyagetours.com": {
@@ -8503,8 +8663,8 @@
     }
   },
   "meta": {
-    "last_run": "2026-12-03T07:03:40Z",
-    "last_success": "2026-12-03T07:03:40Z",
-    "window_hours": 30
+    "last_run": "2026-12-04T07:50:55Z",
+    "last_success": "2026-12-04T07:50:55Z",
+    "window_hours": 26
   }
 }
