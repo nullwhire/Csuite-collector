@@ -2498,7 +2498,7 @@
       ],
       "ip": "103.168.67.72",
       "key": "doucuments.sbs",
-      "last_seen": "2026-12-03T20:33:24.658Z",
+      "last_seen": "2026-12-04T14:20:23.514Z",
       "queries": [
         "Q3b_utils_pdfviewer"
       ],
@@ -2515,7 +2515,8 @@
         "01a23d9c-35cb-7181-8c1f-0a69de1c26cd",
         "01a23c50-395d-7399-8574-559c8d71cd78",
         "01a23c02-5afb-723c-8fcb-b277f7ad7625",
-        "01a23bf5-3ea6-72b0-b224-8802b7ff3660"
+        "01a23bf5-3ea6-72b0-b224-8802b7ff3660",
+        "01a2416d-5cf7-70b0-acbe-5d91cc6dffc5"
       ]
     },
     "dupintt.com": {
@@ -4358,7 +4359,7 @@
       ],
       "ip": "108.179.253.168",
       "key": "institutoinfantil.com.br",
-      "last_seen": "2026-12-04T01:24:22.097Z",
+      "last_seen": "2026-12-04T19:43:24.649Z",
       "queries": [
         "Q3b_utils_pdfviewer"
       ],
@@ -4370,7 +4371,8 @@
       ],
       "uuids": [
         "01a23ea6-e193-7426-924e-21d0c567198b",
-        "01a23e95-236f-76ce-a7a6-2d600aea3d2a"
+        "01a23e95-236f-76ce-a7a6-2d600aea3d2a",
+        "01a24295-15c3-7108-aef6-1aea70a4eb1e"
       ]
     },
     "ivegx.click": {
@@ -6694,7 +6696,7 @@
       ],
       "ip": "104.18.54.45",
       "key": "pub-def1757768e44ee4901749848f225c06.r2.dev",
-      "last_seen": "2026-10-12T12:50:48.570Z",
+      "last_seen": "2026-12-04T20:26:48.584Z",
       "queries": [
         "Q3a_adobe_html"
       ],
@@ -6706,7 +6708,8 @@
       "uuids": [
         "01a112bb-019b-711d-bf7b-2c8d6e22d375",
         "01a13029-e11c-7268-a3b9-0e2f2a897232",
-        "01a12fcf-ef12-749d-b2ed-e5784f64ee01"
+        "01a12fcf-ef12-749d-b2ed-e5784f64ee01",
+        "01a242bc-69b1-72d9-b40b-d9c1009faba4"
       ]
     },
     "puntocanela.mx": {
@@ -8663,8 +8666,8 @@
     }
   },
   "meta": {
-    "last_run": "2026-12-04T07:50:55Z",
-    "last_success": "2026-12-04T07:50:55Z",
-    "window_hours": 26
+    "last_run": "2026-12-04T20:43:55Z",
+    "last_success": "2026-12-04T20:43:55Z",
+    "window_hours": 14
   }
 }

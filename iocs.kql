@@ -1,4 +1,4 @@
-// CSuite candidate IOCs, generated 2026-12-04T07:50:55Z by collect.py
+// CSuite candidate IOCs, generated 2026-12-04T20:43:55Z by collect.py
 // Heuristic candidates, NOT verified as malicious.
 // Minimum confidence: low. Excludes status=false_positive.
 // domains: 320 | ips: 0 | urls: 410
