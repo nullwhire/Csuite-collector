@@ -632,7 +632,7 @@
       ],
       "ip": "134.209.89.137",
       "key": "alma-stores.com",
-      "last_seen": "2026-11-30T12:50:02.449Z",
+      "last_seen": "2026-12-05T01:20:02.407Z",
       "queries": [
         "Q3b_utils_pdfviewer"
       ],
@@ -649,7 +649,8 @@
         "01a20ae9-3f1c-72a0-b86d-76899a5eb081",
         "01a20d33-8316-73c8-bcc1-e30fcbc52911",
         "01a20cfc-4851-73b8-9bf3-0b2e27fad13d",
-        "01a22c81-3979-75b0-9e5c-b12ea1251f8c"
+        "01a22c81-3979-75b0-9e5c-b12ea1251f8c",
+        "01a243c9-4e81-71ba-a488-6870990de31c"
       ]
     },
     "amanah-associates.com": {
@@ -860,7 +861,7 @@
       ],
       "ip": "191.252.141.106",
       "key": "aral-latam.com",
-      "last_seen": "2026-11-04T00:13:28.020Z",
+      "last_seen": "2026-12-05T04:26:04.656Z",
       "queries": [
         "Q3a_adobe_html"
       ],
@@ -875,7 +876,8 @@
         "01a15969-3b2a-75ca-b943-d87f9dfa8cfc",
         "01a15b0a-5d2b-703b-9385-75d749a1b362",
         "01a15f3d-8a38-73c5-9cda-5ebd775630f3",
-        "01a1a3e7-2b4b-75f8-abbb-1bee69d8eac2"
+        "01a1a3e7-2b4b-75f8-abbb-1bee69d8eac2",
+        "01a24473-86c0-7545-aeda-f425415c42c0"
       ]
     },
     "ashland-energy.com": {
@@ -3049,7 +3051,7 @@
       ],
       "ip": "216.198.79.67",
       "key": "flhealthlicense-tawny.vercel.app",
-      "last_seen": "2026-11-24T05:13:09.103Z",
+      "last_seen": "2026-12-05T01:16:36.744Z",
       "queries": [
         "Q3b_utils_pdfviewer"
       ],
@@ -3271,7 +3273,7 @@
       ],
       "ip": "216.198.79.3",
       "key": "floridahelath-theta.vercel.app",
-      "last_seen": "2026-11-17T12:37:45.134Z",
+      "last_seen": "2026-12-05T05:09:58.651Z",
       "queries": [
         "Q3b_utils_pdfviewer"
       ],
@@ -3792,7 +3794,7 @@
       ],
       "ip": "216.198.79.67",
       "key": "healthlicense-blond.vercel.app",
-      "last_seen": "2026-11-16T12:26:47.487Z",
+      "last_seen": "2026-12-05T05:07:12.162Z",
       "queries": [
         "Q3b_utils_pdfviewer"
       ],
@@ -3891,7 +3893,7 @@
       ],
       "ip": "216.198.79.67",
       "key": "healthlicensefl-amber.vercel.app",
-      "last_seen": "2026-11-14T17:44:41.113Z",
+      "last_seen": "2026-12-04T23:06:44.920Z",
       "queries": [
         "Q3b_utils_pdfviewer"
       ],
@@ -6088,6 +6090,30 @@
       ],
       "uuids": [
         "01a18ad4-e37a-750b-a1a8-6a1259aeacc0"
+      ]
+    },
+    "operaparatodos.com.br": {
+      "asn": "AS27715",
+      "confidence": "medium",
+      "first_run": "2026-12-05T07:36:50Z",
+      "first_seen": "2026-12-05T03:46:01.825Z",
+      "hosts": [
+        "coi.operaparatodos.com.br"
+      ],
+      "ip": "191.252.142.127",
+      "key": "operaparatodos.com.br",
+      "last_seen": "2026-12-05T03:46:01.825Z",
+      "queries": [
+        "Q3b_utils_pdfviewer"
+      ],
+      "scope": "host",
+      "status": "new",
+      "title": "PDF Viewer",
+      "urls": [
+        "http://coi.operaparatodos.com.br/gbew/car/was/breaktime.html"
+      ],
+      "uuids": [
+        "01a2444e-7455-76f8-8779-0f2caf4c8304"
       ]
     },
     "orange-pine-0eed.consumerslpg.workers.dev": {
@@ -8666,8 +8692,8 @@
     }
   },
   "meta": {
-    "last_run": "2026-12-04T20:43:55Z",
-    "last_success": "2026-12-04T20:43:55Z",
-    "window_hours": 14
+    "last_run": "2026-12-05T07:36:50Z",
+    "last_success": "2026-12-05T07:36:50Z",
+    "window_hours": 12
   }
 }
