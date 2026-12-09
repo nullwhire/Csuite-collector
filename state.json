@@ -1229,6 +1229,31 @@
         "01a15cb6-89bf-749b-a2e3-3936ad429769"
       ]
     },
+    "bombaygoldanddiamonds.com": {
+      "asn": "AS22611",
+      "confidence": "medium",
+      "first_run": "2026-12-09T03:40:54Z",
+      "first_seen": "2026-12-08T20:19:31.611Z",
+      "hosts": [
+        "bombaygoldanddiamonds.com"
+      ],
+      "ip": "216.194.169.169",
+      "key": "bombaygoldanddiamonds.com",
+      "last_seen": "2026-12-09T01:00:30.813Z",
+      "queries": [
+        "Q3b_utils_pdfviewer"
+      ],
+      "scope": "host",
+      "status": "new",
+      "title": "PDF Viewer",
+      "urls": [
+        "https://bombaygoldanddiamonds.com/homepage/drctpadobe.html"
+      ],
+      "uuids": [
+        "01a25850-d86e-73fe-a61f-35acf4da59c6",
+        "01a2574f-7458-72da-a87b-67e50724cd95"
+      ]
+    },
     "botsea.club": {
       "asn": "AS31898",
       "confidence": "medium",
@@ -8750,8 +8775,8 @@
     }
   },
   "meta": {
-    "last_run": "2026-12-08T18:11:37Z",
-    "last_success": "2026-12-08T18:11:37Z",
-    "window_hours": 18
+    "last_run": "2026-12-09T03:40:54Z",
+    "last_success": "2026-12-09T03:40:54Z",
+    "window_hours": 11
   }
 }
