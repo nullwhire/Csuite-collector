@@ -1239,7 +1239,7 @@
       ],
       "ip": "216.194.169.169",
       "key": "bombaygoldanddiamonds.com",
-      "last_seen": "2026-12-09T01:00:30.813Z",
+      "last_seen": "2026-12-09T19:16:26.131Z",
       "queries": [
         "Q3b_utils_pdfviewer"
       ],
@@ -1251,7 +1251,10 @@
       ],
       "uuids": [
         "01a25850-d86e-73fe-a61f-35acf4da59c6",
-        "01a2574f-7458-72da-a87b-67e50724cd95"
+        "01a2574f-7458-72da-a87b-67e50724cd95",
+        "01a25c3c-18b5-74df-9be1-7d2c82363c92",
+        "01a25ab8-b663-708c-9438-7167d14d154f",
+        "01a2592d-6de6-70cb-95c5-a69212b6c758"
       ]
     },
     "botsea.club": {
@@ -3620,7 +3623,7 @@
       ],
       "ip": "199.79.62.20",
       "key": "gmsiddeshwara.com",
-      "last_seen": "2026-12-01T07:25:28.054Z",
+      "last_seen": "2026-12-09T12:10:16.145Z",
       "queries": [
         "Q3b_utils_pdfviewer"
       ],
@@ -3631,7 +3634,8 @@
         "https://gmsiddeshwara.com/aa/"
       ],
       "uuids": [
-        "01a2307e-6a05-767f-8849-43d3810b745e"
+        "01a2307e-6a05-767f-8849-43d3810b745e",
+        "01a25ab6-0064-74bc-adc2-b7b73a1d4efe"
       ]
     },
     "googleapis.com": {
@@ -4586,6 +4590,30 @@
         "01a1d225-d815-73aa-9d75-78d356f47202",
         "01a1f722-0bfd-76eb-a8a5-7607239f85fe",
         "01a20c77-deb0-70cb-9c1f-b88cecb598a0"
+      ]
+    },
+    "jumpingtoast.top": {
+      "asn": "AS19871",
+      "confidence": "medium",
+      "first_run": "2026-12-09T20:45:08Z",
+      "first_seen": "2026-12-09T16:05:52.511Z",
+      "hosts": [
+        "jumpingtoast.top"
+      ],
+      "ip": "69.49.246.105",
+      "key": "jumpingtoast.top",
+      "last_seen": "2026-12-09T16:05:52.511Z",
+      "queries": [
+        "Q3b_utils_pdfviewer"
+      ],
+      "scope": "host",
+      "status": "new",
+      "title": "PDF Viewer",
+      "urls": [
+        "https://jumpingtoast.top/stiplan/opd.html"
+      ],
+      "uuids": [
+        "01a25b8c-d293-777d-a799-06c33841d176"
       ]
     },
     "junailperfumes.com": {
@@ -5969,6 +5997,30 @@
         "01a0f85d-98f3-72cd-9689-6c99e083eb8a"
       ]
     },
+    "nnonin.com": {
+      "asn": "AS399646",
+      "confidence": "medium",
+      "first_run": "2026-12-09T20:45:08Z",
+      "first_seen": "2026-12-09T17:09:11.931Z",
+      "hosts": [
+        "file.shared.nnonin.com"
+      ],
+      "ip": "205.186.117.74",
+      "key": "nnonin.com",
+      "last_seen": "2026-12-09T17:09:11.931Z",
+      "queries": [
+        "Q3b_utils_pdfviewer"
+      ],
+      "scope": "host",
+      "status": "new",
+      "title": "PDF Viewer",
+      "urls": [
+        "https://file.shared.nnonin.com/zmPGkyQb"
+      ],
+      "uuids": [
+        "01a25bc7-892e-747b-8027-e1a554cc7d26"
+      ]
+    },
     "noiseiq.ink": {
       "asn": "AS31898",
       "confidence": "high",
@@ -6866,6 +6918,31 @@
       ],
       "uuids": [
         "01a1ae85-4673-749c-abb1-c3e2f1591e27"
+      ]
+    },
+    "rapiditltd.com": {
+      "asn": "AS136246",
+      "confidence": "medium",
+      "first_run": "2026-12-09T20:45:08Z",
+      "first_seen": "2026-12-09T13:05:57.634Z",
+      "hosts": [
+        "rapiditltd.com"
+      ],
+      "ip": "14.128.14.245",
+      "key": "rapiditltd.com",
+      "last_seen": "2026-12-09T17:01:42.489Z",
+      "queries": [
+        "Q3b_utils_pdfviewer"
+      ],
+      "scope": "host",
+      "status": "new",
+      "title": "PDF Viewer",
+      "urls": [
+        "https://rapiditltd.com/rd22m/gvbty.html"
+      ],
+      "uuids": [
+        "01a25bc0-cc8e-7216-8e99-d880ef20ea10",
+        "01a25ae9-044f-75dd-b09e-74e246cb6cb4"
       ]
     },
     "rapidoservice.com.br": {
@@ -8391,6 +8468,30 @@
         "01a23d83-1a7c-7532-a639-800b06cc6a34"
       ]
     },
+    "whyoffshore.org": {
+      "asn": "AS32475",
+      "confidence": "medium",
+      "first_run": "2026-12-09T20:45:08Z",
+      "first_seen": "2026-12-09T14:41:32.344Z",
+      "hosts": [
+        "whyoffshore.org"
+      ],
+      "ip": "198.20.73.69",
+      "key": "whyoffshore.org",
+      "last_seen": "2026-12-09T14:41:32.344Z",
+      "queries": [
+        "Q3a_adobe_html"
+      ],
+      "scope": "host",
+      "status": "new",
+      "title": "Page not found – WHY OFFSHORE COMPANY AND OFFSHORE FUND BLOG",
+      "urls": [
+        "https://whyoffshore.org/old/Adobe_Installer.html"
+      ],
+      "uuids": [
+        "01a25b40-0fec-70eb-9428-f929b066f1cb"
+      ]
+    },
     "winnersvoyagetours.com": {
       "asn": "AS31898",
       "confidence": "high",
@@ -8775,8 +8876,8 @@
     }
   },
   "meta": {
-    "last_run": "2026-12-09T03:40:54Z",
-    "last_success": "2026-12-09T03:40:54Z",
-    "window_hours": 11
+    "last_run": "2026-12-09T20:45:08Z",
+    "last_success": "2026-12-09T20:45:08Z",
+    "window_hours": 19
   }
 }
