@@ -5347,17 +5347,42 @@
         "01a1a93b-7a99-74a9-aca5-821d95ecf4b9"
       ]
     },
+    "mequadrado.pt": {
+      "asn": "AS34762",
+      "confidence": "medium",
+      "first_run": "2026-12-10T14:22:36Z",
+      "first_seen": "2026-12-10T10:22:19.112Z",
+      "hosts": [
+        "www.mequadrado.pt"
+      ],
+      "ip": "62.193.193.46",
+      "key": "mequadrado.pt",
+      "last_seen": "2026-12-10T10:22:19.112Z",
+      "queries": [
+        "Q3b_utils_pdfviewer"
+      ],
+      "scope": "host",
+      "status": "new",
+      "title": "PDF Viewer",
+      "urls": [
+        "https://www.mequadrado.pt/actionrequired/pssnatepadobe.html"
+      ],
+      "uuids": [
+        "01a25f79-926d-704a-bdba-1429ced4b8ac"
+      ]
+    },
     "meraksoul.com": {
       "asn": "AS11042",
       "confidence": "high",
       "first_run": "2026-11-05T06:38:15Z",
       "first_seen": "2026-11-05T01:03:00.506Z",
       "hosts": [
-        "meraksoul.com"
+        "meraksoul.com",
+        "www.meraksoul.com"
       ],
       "ip": "205.251.137.171",
       "key": "meraksoul.com",
-      "last_seen": "2026-12-05T16:01:08.389Z",
+      "last_seen": "2026-12-10T12:17:27.103Z",
       "queries": [
         "Q3a_adobe_html",
         "Q3b_utils_pdfviewer"
@@ -5366,7 +5391,8 @@
       "status": "new",
       "title": "PDF Viewer",
       "urls": [
-        "https://meraksoul.com/docv/Adobe_Installer.html"
+        "https://meraksoul.com/docv/Adobe_Installer.html",
+        "https://www.meraksoul.com/docv/Adobe_Installer.html"
       ],
       "uuids": [
         "01a1aa07-b19b-74bd-af2c-47c2cb6bea31",
@@ -8498,11 +8524,12 @@
       "first_run": "2026-11-20T20:06:44Z",
       "first_seen": "2026-11-20T13:06:08.622Z",
       "hosts": [
-        "winnersvoyagetours.com"
+        "winnersvoyagetours.com",
+        "www.winnersvoyagetours.com"
       ],
       "ip": "162.214.159.182",
       "key": "winnersvoyagetours.com",
-      "last_seen": "2026-11-26T00:28:13.235Z",
+      "last_seen": "2026-12-10T04:30:52.757Z",
       "queries": [
         "Q3a_adobe_html",
         "Q3b_utils_pdfviewer"
@@ -8511,7 +8538,9 @@
       "status": "new",
       "title": "PDF Viewer",
       "urls": [
-        "https://winnersvoyagetours.com/Adobe_Installer.html"
+        "https://winnersvoyagetours.com/Adobe_Installer.html",
+        "http://www.winnersvoyagetours.com/Adobe_Installer.html",
+        "https://www.winnersvoyagetours.com/Adobe_Installer.html"
       ],
       "uuids": [
         "01a1fa6e-1815-761d-ad97-5334e892b8bc",
@@ -8521,7 +8550,9 @@
         "01a1fd13-99bd-76d0-9e97-f6372d9dc8f7",
         "01a201f5-5ef2-7423-8ea0-95aa1e07d66d",
         "01a2002f-e4a8-7373-82d0-d2e9774eb516",
-        "01a21540-30f5-77ef-9f87-56c4224e37b5"
+        "01a21540-30f5-77ef-9f87-56c4224e37b5",
+        "01a25e37-7563-734c-8ff8-31801b9c899a",
+        "01a25d77-692d-739c-90da-43abe44314ab"
       ]
     },
     "wjsassoc.com": {
@@ -8876,8 +8907,8 @@
     }
   },
   "meta": {
-    "last_run": "2026-12-09T20:45:08Z",
-    "last_success": "2026-12-09T20:45:08Z",
+    "last_run": "2026-12-10T14:22:36Z",
+    "last_success": "2026-12-10T14:22:36Z",
     "window_hours": 19
   }
 }
