@@ -543,6 +543,31 @@
         "01a23f79-1e46-7779-8cc7-9ed8ff728649"
       ]
     },
+    "akalabar.com.br": {
+      "asn": "AS31898",
+      "confidence": "medium",
+      "first_run": "2026-12-11T09:10:19Z",
+      "first_seen": "2026-12-11T01:02:40.540Z",
+      "hosts": [
+        "akalabar.com.br"
+      ],
+      "ip": "216.172.172.29",
+      "key": "akalabar.com.br",
+      "last_seen": "2026-12-11T04:31:15.392Z",
+      "queries": [
+        "Q3b_utils_pdfviewer"
+      ],
+      "scope": "host",
+      "status": "new",
+      "title": "PDF Viewer",
+      "urls": [
+        "https://akalabar.com.br/installer/index.html"
+      ],
+      "uuids": [
+        "01a2635e-1b9b-754d-8c4c-e2529f0efc09",
+        "01a2629f-8ae1-7399-a0a5-75e514dc4d9a"
+      ]
+    },
     "aligra.net": {
       "asn": "AS398101",
       "confidence": "medium",
@@ -1703,6 +1728,30 @@
         "01a1c2e3-adeb-70ab-97a5-ec69697adc4d"
       ]
     },
+    "chengtianfenghe.com": {
+      "asn": "AS24961",
+      "confidence": "medium",
+      "first_run": "2026-12-11T09:10:19Z",
+      "first_seen": "2026-12-10T23:52:38.025Z",
+      "hosts": [
+        "pro.chengtianfenghe.com"
+      ],
+      "ip": "89.163.237.117",
+      "key": "chengtianfenghe.com",
+      "last_seen": "2026-12-10T23:52:38.025Z",
+      "queries": [
+        "Q3b_utils_pdfviewer"
+      ],
+      "scope": "host",
+      "status": "new",
+      "title": "PDF Viewer",
+      "urls": [
+        "https://pro.chengtianfenghe.com/secure/spo/"
+      ],
+      "uuids": [
+        "01a2625f-6f76-75cf-b863-d7c7c0c3d28f"
+      ]
+    },
     "cinetixgroup.com": {
       "asn": "AS31898",
       "confidence": "medium",
@@ -2601,6 +2650,30 @@
         "01a2416d-5cf7-70b0-acbe-5d91cc6dffc5"
       ]
     },
+    "downladd.xyz": {
+      "asn": "AS209378",
+      "confidence": "medium",
+      "first_run": "2026-12-11T09:10:19Z",
+      "first_seen": "2026-12-10T16:26:17.368Z",
+      "hosts": [
+        "doc.downladd.xyz"
+      ],
+      "ip": "89.125.169.175",
+      "key": "downladd.xyz",
+      "last_seen": "2026-12-10T16:26:17.368Z",
+      "queries": [
+        "Q3b_utils_pdfviewer"
+      ],
+      "scope": "host",
+      "status": "new",
+      "title": "PDF Viewer",
+      "urls": [
+        "https://doc.downladd.xyz/"
+      ],
+      "uuids": [
+        "01a260c6-cc59-75e0-a3b3-3c94b7865fb4"
+      ]
+    },
     "dupintt.com": {
       "asn": "AS24961",
       "confidence": "medium",
@@ -3199,7 +3272,7 @@
       ],
       "ip": "216.198.79.131",
       "key": "flhealthlicense.vercel.app",
-      "last_seen": "2026-12-01T15:46:15.867Z",
+      "last_seen": "2026-12-11T08:58:44.912Z",
       "queries": [
         "Q3b_utils_pdfviewer"
       ],
@@ -3943,7 +4016,7 @@
       ],
       "ip": "64.29.17.67",
       "key": "healthlicense-zeta.vercel.app",
-      "last_seen": "2026-11-16T12:26:48.095Z",
+      "last_seen": "2026-12-11T09:04:30.762Z",
       "queries": [
         "Q3b_utils_pdfviewer"
       ],
@@ -5382,7 +5455,7 @@
       ],
       "ip": "205.251.137.171",
       "key": "meraksoul.com",
-      "last_seen": "2026-12-10T12:17:27.103Z",
+      "last_seen": "2026-12-10T21:26:06.972Z",
       "queries": [
         "Q3a_adobe_html",
         "Q3b_utils_pdfviewer"
@@ -7248,6 +7321,31 @@
         "01a1d528-8958-70e9-8794-6a842ef925f5"
       ]
     },
+    "ritecode.ir": {
+      "asn": "AS60631",
+      "confidence": "medium",
+      "first_run": "2026-12-11T09:10:19Z",
+      "first_seen": "2026-12-11T01:02:57.838Z",
+      "hosts": [
+        "ritecode.ir"
+      ],
+      "ip": "130.185.77.97",
+      "key": "ritecode.ir",
+      "last_seen": "2026-12-11T04:46:53.267Z",
+      "queries": [
+        "Q3b_utils_pdfviewer"
+      ],
+      "scope": "host",
+      "status": "new",
+      "title": "PDF Viewer",
+      "urls": [
+        "https://ritecode.ir/Install/hospiceindex.html"
+      ],
+      "uuids": [
+        "01a2636c-cbbc-7182-948c-a3ee99047262",
+        "01a2629f-c5c1-7431-abb7-355b762a6ec0"
+      ]
+    },
     "roma-sanfelice.de": {
       "asn": "AS51167",
       "confidence": "medium",
@@ -8907,8 +9005,8 @@
     }
   },
   "meta": {
-    "last_run": "2026-12-10T14:22:36Z",
-    "last_success": "2026-12-10T14:22:36Z",
-    "window_hours": 19
+    "last_run": "2026-12-11T09:10:19Z",
+    "last_success": "2026-12-11T09:10:19Z",
+    "window_hours": 20
   }
 }
