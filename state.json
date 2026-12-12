@@ -1804,6 +1804,31 @@
         "01a16623-d345-723b-b705-6f2706499fdc"
       ]
     },
+    "cloudtahoe.cloud": {
+      "asn": "AS31898",
+      "confidence": "high",
+      "first_run": "2026-12-12T22:00:02Z",
+      "first_seen": "2026-12-12T16:23:40.192Z",
+      "hosts": [
+        "cloudtahoe.cloud"
+      ],
+      "ip": "66.116.239.171",
+      "key": "cloudtahoe.cloud",
+      "last_seen": "2026-12-12T16:23:40.192Z",
+      "queries": [
+        "Q3a_adobe_html",
+        "Q3b_utils_pdfviewer"
+      ],
+      "scope": "host",
+      "status": "new",
+      "title": "PDF Viewer",
+      "urls": [
+        "https://cloudtahoe.cloud/pool.html"
+      ],
+      "uuids": [
+        "01a26b11-146a-7651-b163-59132e6c1137"
+      ]
+    },
     "cod-indigenouslocalknowledge.org": {
       "asn": "AS24961",
       "confidence": "medium",
@@ -2901,6 +2926,31 @@
         "01a156d3-f37c-745e-afe0-8108c2ae5b63",
         "01a157ed-0db5-77b9-bd16-f4b7e04f7912",
         "01a15f3a-9087-7528-9570-f25430266d84"
+      ]
+    },
+    "emilianocarmona.com": {
+      "asn": "AS16276",
+      "confidence": "medium",
+      "first_run": "2026-12-12T22:00:02Z",
+      "first_seen": "2026-12-12T13:06:48.102Z",
+      "hosts": [
+        "emilianocarmona.com"
+      ],
+      "ip": "193.70.100.53",
+      "key": "emilianocarmona.com",
+      "last_seen": "2026-12-12T17:02:18.881Z",
+      "queries": [
+        "Q3b_utils_pdfviewer"
+      ],
+      "scope": "host",
+      "status": "new",
+      "title": "PDF Viewer",
+      "urls": [
+        "https://emilianocarmona.com/izlx/swiss.html"
+      ],
+      "uuids": [
+        "01a26b34-71b2-7738-aa15-b4cb037b41e4",
+        "01a26a5c-cb0b-726d-a5b3-ff0fd293a288"
       ]
     },
     "emmausroadapologetics.org": {
@@ -4640,7 +4690,7 @@
       ],
       "ip": "186.250.244.98",
       "key": "jornaldapraia.net",
-      "last_seen": "2026-12-11T16:35:41.203Z",
+      "last_seen": "2026-12-12T16:05:31.297Z",
       "queries": [
         "Q3a_adobe_html",
         "Q3b_utils_pdfviewer"
@@ -4676,7 +4726,7 @@
       ],
       "ip": "50.6.202.214",
       "key": "jqxzeo.sbs",
-      "last_seen": "2026-12-12T05:44:16.969Z",
+      "last_seen": "2026-12-12T14:19:49.948Z",
       "queries": [
         "Q3a_adobe_html",
         "Q3b_utils_pdfviewer"
@@ -4692,7 +4742,8 @@
         "01a26893-d3e5-72a2-8d15-13188d95dc37",
         "01a267c7-fb03-71ea-87f3-16f8fbf28037",
         "01a265a5-8ab3-75a9-8895-1cc3f8b50afb",
-        "01a26565-d8c1-747e-a048-c29c22144a13"
+        "01a26565-d8c1-747e-a048-c29c22144a13",
+        "01a26a9f-bcea-74b5-8631-e6491b90349e"
       ]
     },
     "jumpingtoast.top": {
@@ -9061,8 +9112,8 @@
     }
   },
   "meta": {
-    "last_run": "2026-12-12T05:48:22Z",
-    "last_success": "2026-12-12T05:48:22Z",
-    "window_hours": 22
+    "last_run": "2026-12-12T22:00:02Z",
+    "last_success": "2026-12-12T22:00:02Z",
+    "window_hours": 18
   }
 }
