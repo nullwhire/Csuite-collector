@@ -2985,7 +2985,7 @@
       ],
       "ip": "50.116.87.93",
       "key": "equiperallysolucionatica.com.br",
-      "last_seen": "2026-11-28T16:25:37.734Z",
+      "last_seen": "2026-12-12T00:17:28.681Z",
       "queries": [
         "Q3a_adobe_html",
         "Q3b_utils_pdfviewer"
@@ -3004,7 +3004,8 @@
         "01a18530-33d7-7474-ab33-3b5333108852",
         "01a18ae4-f207-702a-864c-8da733e70ba9",
         "01a1918f-bf69-706b-8822-7d05ef5da5fb",
-        "01a222f9-c672-7361-832e-836c2b8c55db"
+        "01a222f9-c672-7361-832e-836c2b8c55db",
+        "01a2679c-7c45-7528-94b7-4bc955f3c49d"
       ]
     },
     "equipodeortopedia.com.mx": {
@@ -4639,7 +4640,7 @@
       ],
       "ip": "186.250.244.98",
       "key": "jornaldapraia.net",
-      "last_seen": "2026-12-08T07:28:08.062Z",
+      "last_seen": "2026-12-11T16:35:41.203Z",
       "queries": [
         "Q3a_adobe_html",
         "Q3b_utils_pdfviewer"
@@ -4663,6 +4664,35 @@
         "01a1d225-d815-73aa-9d75-78d356f47202",
         "01a1f722-0bfd-76eb-a8a5-7607239f85fe",
         "01a20c77-deb0-70cb-9c1f-b88cecb598a0"
+      ]
+    },
+    "jqxzeo.sbs": {
+      "asn": "AS31898",
+      "confidence": "high",
+      "first_run": "2026-12-12T05:48:22Z",
+      "first_seen": "2026-12-11T13:58:32.833Z",
+      "hosts": [
+        "jqxzeo.sbs"
+      ],
+      "ip": "50.6.202.214",
+      "key": "jqxzeo.sbs",
+      "last_seen": "2026-12-12T05:44:16.969Z",
+      "queries": [
+        "Q3a_adobe_html",
+        "Q3b_utils_pdfviewer"
+      ],
+      "scope": "host",
+      "status": "new",
+      "title": "PDF Viewer",
+      "urls": [
+        "https://jqxzeo.sbs/Adobe_Installer.html"
+      ],
+      "uuids": [
+        "01a268c7-bab9-734a-8a78-2619e9d7d204",
+        "01a26893-d3e5-72a2-8d15-13188d95dc37",
+        "01a267c7-fb03-71ea-87f3-16f8fbf28037",
+        "01a265a5-8ab3-75a9-8895-1cc3f8b50afb",
+        "01a26565-d8c1-747e-a048-c29c22144a13"
       ]
     },
     "jumpingtoast.top": {
@@ -5006,7 +5036,7 @@
       ],
       "ip": "174.127.120.145",
       "key": "lamanuelamezcal.com",
-      "last_seen": "2026-11-26T22:58:02.797Z",
+      "last_seen": "2026-12-11T16:01:03.043Z",
       "queries": [
         "Q3a_adobe_html"
       ],
@@ -5019,7 +5049,8 @@
       "uuids": [
         "01a1ce22-4183-721c-a525-202fadef7781",
         "01a1cd4a-39bb-76f3-a21d-6df020d75616",
-        "01a21a14-7051-7656-b042-739439694111"
+        "01a21a14-7051-7656-b042-739439694111",
+        "01a265d6-0c89-777e-8f3c-845043e3371a"
       ]
     },
     "legaljogja.com": {
@@ -6817,6 +6848,30 @@
         "01a1ff31-13d0-734f-9e76-afffc0e10a0a"
       ]
     },
+    "psitacideos.net": {
+      "asn": "AS34762",
+      "confidence": "medium",
+      "first_run": "2026-12-12T05:48:22Z",
+      "first_seen": "2026-12-11T16:25:54.137Z",
+      "hosts": [
+        "psitacideos.net"
+      ],
+      "ip": "62.193.192.238",
+      "key": "psitacideos.net",
+      "last_seen": "2026-12-11T16:25:54.137Z",
+      "queries": [
+        "Q3b_utils_pdfviewer"
+      ],
+      "scope": "host",
+      "status": "new",
+      "title": "PDF Viewer",
+      "urls": [
+        "https://psitacideos.net/remitance/aDobe.html"
+      ],
+      "uuids": [
+        "01a265ec-ba01-768b-b332-816356e8008f"
+      ]
+    },
     "ptai.in": {
       "asn": "AS31898",
       "confidence": "low",
@@ -8016,7 +8071,7 @@
       ],
       "ip": "162.240.69.98",
       "key": "texasaircraftexpo.com",
-      "last_seen": "2026-11-12T05:02:17.697Z",
+      "last_seen": "2026-12-11T16:01:25.421Z",
       "queries": [
         "Q3a_adobe_html",
         "Q3b_utils_pdfviewer"
@@ -8030,7 +8085,8 @@
       "uuids": [
         "01a1ca4b-7c19-736c-b897-d35488c47366",
         "01a1ce22-3e7d-77db-a3d1-00607d18c394",
-        "01a1cd4a-330f-7729-bddf-553159a3dfd4"
+        "01a1cd4a-330f-7729-bddf-553159a3dfd4",
+        "01a265d6-0602-72e5-9de6-4070c4b21b20"
       ]
     },
     "thamizhnadu.com": {
@@ -9005,8 +9061,8 @@
     }
   },
   "meta": {
-    "last_run": "2026-12-11T09:10:19Z",
-    "last_success": "2026-12-11T09:10:19Z",
-    "window_hours": 20
+    "last_run": "2026-12-12T05:48:22Z",
+    "last_success": "2026-12-12T05:48:22Z",
+    "window_hours": 22
   }
 }
