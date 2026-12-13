@@ -852,7 +852,7 @@
       ],
       "ip": "162.215.240.27",
       "key": "apvdelhi.com",
-      "last_seen": "2026-12-06T16:01:36.700Z",
+      "last_seen": "2026-12-13T06:54:41.618Z",
       "queries": [
         "Q3a_adobe_html",
         "Q3b_utils_pdfviewer"
@@ -1814,7 +1814,7 @@
       ],
       "ip": "66.116.239.171",
       "key": "cloudtahoe.cloud",
-      "last_seen": "2026-12-12T16:23:40.192Z",
+      "last_seen": "2026-12-13T04:46:51.671Z",
       "queries": [
         "Q3a_adobe_html",
         "Q3b_utils_pdfviewer"
@@ -1826,7 +1826,9 @@
         "https://cloudtahoe.cloud/pool.html"
       ],
       "uuids": [
-        "01a26b11-146a-7651-b163-59132e6c1137"
+        "01a26b11-146a-7651-b163-59132e6c1137",
+        "01a26db9-6007-72d1-aa7d-62d2875c6ba1",
+        "01a26cec-9286-736c-ba4f-7f11f8dba410"
       ]
     },
     "cod-indigenouslocalknowledge.org": {
@@ -2091,7 +2093,7 @@
       ],
       "ip": "94.72.101.64",
       "key": "cvouab.com",
-      "last_seen": "2026-11-15T01:47:37.636Z",
+      "last_seen": "2026-12-12T23:03:06.763Z",
       "queries": [
         "Q3a_adobe_html",
         "Q3b_utils_pdfviewer"
@@ -2938,7 +2940,7 @@
       ],
       "ip": "193.70.100.53",
       "key": "emilianocarmona.com",
-      "last_seen": "2026-12-12T17:02:18.881Z",
+      "last_seen": "2026-12-13T00:42:07.112Z",
       "queries": [
         "Q3b_utils_pdfviewer"
       ],
@@ -2950,7 +2952,8 @@
       ],
       "uuids": [
         "01a26b34-71b2-7738-aa15-b4cb037b41e4",
-        "01a26a5c-cb0b-726d-a5b3-ff0fd293a288"
+        "01a26a5c-cb0b-726d-a5b3-ff0fd293a288",
+        "01a26cd9-68f0-70f8-9346-5bf144d8a678"
       ]
     },
     "emmausroadapologetics.org": {
@@ -4100,7 +4103,7 @@
       ],
       "ip": "216.198.79.67",
       "key": "healthlicensefl-amber.vercel.app",
-      "last_seen": "2026-12-04T23:06:44.920Z",
+      "last_seen": "2026-12-13T01:00:58.135Z",
       "queries": [
         "Q3b_utils_pdfviewer"
       ],
@@ -4981,7 +4984,7 @@
       ],
       "ip": "192.185.143.249",
       "key": "laboratoires-azbane.com",
-      "last_seen": "2026-10-06T13:22:14.670Z",
+      "last_seen": "2026-12-13T00:44:43.307Z",
       "queries": [
         "Q1c_icon"
       ],
@@ -4991,13 +4994,15 @@
         "https://laboratoires-azbane.com/ftx/9ul34o-1790762666-62cdc6fcc175/",
         "https://laboratoires-azbane.com/ftx/r4ah2d-1790846367-30e3c9902b5d/",
         "https://laboratoires-azbane.com/ftx/tmbhp3-1790953474-35051ab6319b/",
-        "https://laboratoires-azbane.com/ftx/q3te0o-1791292928-1a0a192af2ac/"
+        "https://laboratoires-azbane.com/ftx/q3te0o-1791292928-1a0a192af2ac/",
+        "https://laboratoires-azbane.com/ftx/3tqdh0-1797122677-5ec5ad3e366b/"
       ],
       "uuids": [
         "01a0f1c5-b9a8-776d-8209-066b95fef751",
         "01a0f6c2-bb21-764d-825b-0ad4d4e0d945",
         "01a0fd25-47fe-7774-af3a-3c3d8708bb0b",
-        "01a11160-ed2a-755e-868d-d65cfdbc9d2b"
+        "01a11160-ed2a-755e-868d-d65cfdbc9d2b",
+        "01a26cdb-d64d-77ee-b18a-2bb817f18b49"
       ]
     },
     "lafuente.cr": {
@@ -7918,7 +7923,7 @@
       ],
       "ip": "217.160.0.108",
       "key": "strutsupportsystems.com",
-      "last_seen": "2026-12-02T05:12:32.673Z",
+      "last_seen": "2026-12-12T22:07:18.050Z",
       "queries": [
         "Q3a_adobe_html",
         "Q3b_utils_pdfviewer"
@@ -9112,8 +9117,8 @@
     }
   },
   "meta": {
-    "last_run": "2026-12-12T22:00:02Z",
-    "last_success": "2026-12-12T22:00:02Z",
-    "window_hours": 18
+    "last_run": "2026-12-13T13:18:02Z",
+    "last_success": "2026-12-13T13:18:02Z",
+    "window_hours": 17
   }
 }

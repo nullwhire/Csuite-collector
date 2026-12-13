@@ -1,7 +1,7 @@
-// CSuite candidate IOCs, generated 2026-12-12T22:00:02Z by collect.py
+// CSuite candidate IOCs, generated 2026-12-13T13:18:02Z by collect.py
 // Heuristic candidates, NOT verified as malicious.
 // Minimum confidence: low. Excludes status=false_positive.
-// domains: 337 | ips: 0 | urls: 431
+// domains: 337 | ips: 0 | urls: 432
 let csuite_domains = dynamic([
     "06webmeet.us",
     "1yz.com",
@@ -570,6 +570,7 @@ let csuite_urls = dynamic([
     "https://ktjeqcoy-dpcii7q9gjh9.edgeone.dev/",
     "https://kunishe.com/cic/Adobe_Installer.html",
     "https://kwestventures.com/gf/review.html",
+    "https://laboratoires-azbane.com/ftx/3tqdh0-1797122677-5ec5ad3e366b/",
     "https://laboratoires-azbane.com/ftx/9ul34o-1790762666-62cdc6fcc175/",
     "https://laboratoires-azbane.com/ftx/q3te0o-1791292928-1a0a192af2ac/",
     "https://laboratoires-azbane.com/ftx/r4ah2d-1790846367-30e3c9902b5d/",
