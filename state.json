@@ -4729,7 +4729,7 @@
       ],
       "ip": "50.6.202.214",
       "key": "jqxzeo.sbs",
-      "last_seen": "2026-12-12T14:19:49.948Z",
+      "last_seen": "2026-12-13T20:59:55.627Z",
       "queries": [
         "Q3a_adobe_html",
         "Q3b_utils_pdfviewer"
@@ -4746,7 +4746,8 @@
         "01a267c7-fb03-71ea-87f3-16f8fbf28037",
         "01a265a5-8ab3-75a9-8895-1cc3f8b50afb",
         "01a26565-d8c1-747e-a048-c29c22144a13",
-        "01a26a9f-bcea-74b5-8631-e6491b90349e"
+        "01a26a9f-bcea-74b5-8631-e6491b90349e",
+        "01a27134-5f3b-7525-a9e9-5a75806e8fff"
       ]
     },
     "jumpingtoast.top": {
@@ -7620,7 +7621,7 @@
       ],
       "ip": "208.91.199.120",
       "key": "shrishyamsevasansthan.com",
-      "last_seen": "2026-11-12T23:15:27.201Z",
+      "last_seen": "2026-12-13T16:01:25.992Z",
       "queries": [
         "Q3a_adobe_html",
         "Q3b_utils_pdfviewer"
@@ -7632,7 +7633,8 @@
         "https://shrishyamsevasansthan.com/secure/Adobe_Installer.html"
       ],
       "uuids": [
-        "01a1d20b-5353-7278-9511-2699607030a5"
+        "01a1d20b-5353-7278-9511-2699607030a5",
+        "01a27023-1477-738b-b645-a047cfd41929"
       ]
     },
     "skyloghomes.com": {
@@ -8739,7 +8741,7 @@
       ],
       "ip": "162.214.159.182",
       "key": "winnersvoyagetours.com",
-      "last_seen": "2026-12-10T04:30:52.757Z",
+      "last_seen": "2026-12-13T21:18:29.402Z",
       "queries": [
         "Q3a_adobe_html",
         "Q3b_utils_pdfviewer"
@@ -8750,7 +8752,8 @@
       "urls": [
         "https://winnersvoyagetours.com/Adobe_Installer.html",
         "http://www.winnersvoyagetours.com/Adobe_Installer.html",
-        "https://www.winnersvoyagetours.com/Adobe_Installer.html"
+        "https://www.winnersvoyagetours.com/Adobe_Installer.html",
+        "http://winnersvoyagetours.com/Adobe_Installer.html"
       ],
       "uuids": [
         "01a1fa6e-1815-761d-ad97-5334e892b8bc",
@@ -9117,8 +9120,8 @@
     }
   },
   "meta": {
-    "last_run": "2026-12-13T13:18:02Z",
-    "last_success": "2026-12-13T13:18:02Z",
-    "window_hours": 17
+    "last_run": "2026-12-14T07:47:03Z",
+    "last_success": "2026-12-14T07:47:03Z",
+    "window_hours": 20
   }
 }
