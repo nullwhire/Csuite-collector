@@ -110,6 +110,30 @@
         "01a23bc7-f56e-759f-91df-2a70a208fba5"
       ]
     },
+    "5offerhub.xyz": {
+      "asn": "AS60781",
+      "confidence": "medium",
+      "first_run": "2026-12-15T09:59:52Z",
+      "first_seen": "2026-12-14T17:49:09.897Z",
+      "hosts": [
+        "5offerhub.xyz"
+      ],
+      "ip": "85.17.61.164",
+      "key": "5offerhub.xyz",
+      "last_seen": "2026-12-14T17:49:09.897Z",
+      "queries": [
+        "Q3a_adobe_html"
+      ],
+      "scope": "host",
+      "status": "new",
+      "title": "Account Suspended",
+      "urls": [
+        "https://5offerhub.xyz/cgi-sys/suspendedpage.cgi"
+      ],
+      "uuids": [
+        "01a275ac-1b47-74cd-a497-902ef063d7d7"
+      ]
+    },
     "abenetgeneralservices.ca": {
       "asn": "AS398101",
       "confidence": "high",
@@ -8527,6 +8551,43 @@
         "01a11bba-0d02-753d-a297-19cbaf076c87"
       ]
     },
+    "valebrothers.com": {
+      "asn": "AS54641",
+      "confidence": "high",
+      "first_run": "2026-12-15T09:59:52Z",
+      "first_seen": "2026-12-14T14:56:55.140Z",
+      "hosts": [
+        "www.update.valebrothers.com"
+      ],
+      "ip": "168.235.116.67",
+      "key": "valebrothers.com",
+      "last_seen": "2026-12-14T14:57:48.761Z",
+      "queries": [
+        "Q4_hash"
+      ],
+      "scope": "host",
+      "status": "new",
+      "title": "Telia Webmail — Replica",
+      "urls": [
+        "https://www.update.valebrothers.com/update/providers/telia.php",
+        "https://www.update.valebrothers.com/update/providers/kpnmail.php",
+        "https://www.update.valebrothers.com/update/providers/eastlink.php",
+        "https://www.update.valebrothers.com/update/providers/access.php",
+        "https://www.update.valebrothers.com/update/providers/outlook.php"
+      ],
+      "uuids": [
+        "01a2750f-34b1-7141-a63f-e6976845aef3",
+        "01a2750f-35c4-73ed-b751-2ffdc3b62427",
+        "01a2750e-ae9b-7718-9244-699d2db5b167",
+        "01a2750f-1099-777a-b990-9c64216e6e56",
+        "01a2750f-1702-750c-90f1-85bf539b9810",
+        "01a2750f-07b1-73fe-af63-6f22d084f70a",
+        "01a2750e-f8b1-7332-aa0c-c7a54959d1c3",
+        "01a2750e-fa7d-77ae-86f3-3ca65d9b0a4f",
+        "01a2750e-d7b4-70bf-a930-50c0de15f773",
+        "01a2750e-bcce-717d-a495-cd860012eab2"
+      ]
+    },
     "vandevenbrom.com": {
       "asn": "AS13335",
       "confidence": "medium",
@@ -8571,6 +8632,30 @@
       ],
       "uuids": [
         "01a10ecd-9d8a-75ce-822a-a4ed32a7408f"
+      ]
+    },
+    "verreks.com": {
+      "asn": "AS13335",
+      "confidence": "medium",
+      "first_run": "2026-12-15T09:59:52Z",
+      "first_seen": "2026-12-14T13:41:40.975Z",
+      "hosts": [
+        "verreks.com"
+      ],
+      "ip": "188.114.96.3",
+      "key": "verreks.com",
+      "last_seen": "2026-12-14T13:41:40.975Z",
+      "queries": [
+        "Q3b_utils_pdfviewer"
+      ],
+      "scope": "host",
+      "status": "new",
+      "title": "PDF Viewer",
+      "urls": [
+        "https://verreks.com/scsc/index.html"
+      ],
+      "uuids": [
+        "01a274c9-88ab-768b-b128-602a88b646cd"
       ]
     },
     "viewdrawing.org": {
@@ -9120,8 +9205,8 @@
     }
   },
   "meta": {
-    "last_run": "2026-12-14T07:47:03Z",
-    "last_success": "2026-12-14T07:47:03Z",
-    "window_hours": 20
+    "last_run": "2026-12-15T09:59:52Z",
+    "last_success": "2026-12-15T09:59:52Z",
+    "window_hours": 28
   }
 }
