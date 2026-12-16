@@ -2198,7 +2198,7 @@
       ],
       "ip": "172.67.160.188",
       "key": "decinvite.cc",
-      "last_seen": "2026-12-15T19:58:10.323Z",
+      "last_seen": "2026-12-16T14:16:04.596Z",
       "queries": [
         "Q3a_adobe_html"
       ],
@@ -2206,10 +2206,12 @@
       "status": "new",
       "title": "Just a moment",
       "urls": [
-        "https://adobe.decinvite.cc/6b9f805d1255"
+        "https://adobe.decinvite.cc/6b9f805d1255",
+        "https://adobe.decinvite.cc/7c3be2d98067"
       ],
       "uuids": [
-        "01a27b48-9914-723a-873d-53a96af7b2cb"
+        "01a27b48-9914-723a-873d-53a96af7b2cb",
+        "01a27f35-bf73-7746-b8ef-fe1a1d0583be"
       ]
     },
     "delmarsantos.com": {
@@ -4791,6 +4793,30 @@
         "01a1d225-d815-73aa-9d75-78d356f47202",
         "01a1f722-0bfd-76eb-a8a5-7607239f85fe",
         "01a20c77-deb0-70cb-9c1f-b88cecb598a0"
+      ]
+    },
+    "jowvi.vu": {
+      "asn": "AS13335",
+      "confidence": "medium",
+      "first_run": "2026-12-16T17:06:30Z",
+      "first_seen": "2026-12-16T16:00:29.803Z",
+      "hosts": [
+        "jowvi.vu"
+      ],
+      "ip": "188.114.97.3",
+      "key": "jowvi.vu",
+      "last_seen": "2026-12-16T16:00:29.803Z",
+      "queries": [
+        "Q3a_adobe_html"
+      ],
+      "scope": "host",
+      "status": "new",
+      "title": "Attention Required! | Cloudflare",
+      "urls": [
+        "http://jowvi.vu//Adobe_Installer.html"
+      ],
+      "uuids": [
+        "01a27f95-3cbe-736f-9e77-e5edc81dc63a"
       ]
     },
     "jqxzeo.sbs": {
@@ -7437,6 +7463,30 @@
         "01a1d1bc-4f5b-7665-8124-6e4be1430913"
       ]
     },
+    "resourcer.club": {
+      "asn": "AS31898",
+      "confidence": "medium",
+      "first_run": "2026-12-16T17:06:30Z",
+      "first_seen": "2026-12-16T15:01:38.113Z",
+      "hosts": [
+        "resourcer.club"
+      ],
+      "ip": "66.116.239.171",
+      "key": "resourcer.club",
+      "last_seen": "2026-12-16T15:01:38.113Z",
+      "queries": [
+        "Q3b_utils_pdfviewer"
+      ],
+      "scope": "host",
+      "status": "new",
+      "title": "PDF Viewer",
+      "urls": [
+        "https://resourcer.club/DJMDesigns/"
+      ],
+      "uuids": [
+        "01a27f5f-6bc4-761d-93ce-3cf0c0fd7d82"
+      ]
+    },
     "resourcespackett.help": {
       "asn": "AS13335",
       "confidence": "medium",
@@ -9327,8 +9377,8 @@
     }
   },
   "meta": {
-    "last_run": "2026-12-16T05:53:42Z",
-    "last_success": "2026-12-16T05:53:42Z",
-    "window_hours": 21
+    "last_run": "2026-12-16T17:06:30Z",
+    "last_success": "2026-12-16T17:06:30Z",
+    "window_hours": 13
   }
 }
