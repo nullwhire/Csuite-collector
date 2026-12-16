@@ -7241,7 +7241,7 @@
       ],
       "ip": "14.128.14.245",
       "key": "rapiditltd.com",
-      "last_seen": "2026-12-09T17:01:42.489Z",
+      "last_seen": "2026-12-16T20:26:01.411Z",
       "queries": [
         "Q3b_utils_pdfviewer"
       ],
@@ -7253,7 +7253,8 @@
       ],
       "uuids": [
         "01a25bc0-cc8e-7216-8e99-d880ef20ea10",
-        "01a25ae9-044f-75dd-b09e-74e246cb6cb4"
+        "01a25ae9-044f-75dd-b09e-74e246cb6cb4",
+        "01a28088-61f8-711c-b251-f04698a86a22"
       ]
     },
     "rapidoservice.com.br": {
@@ -8998,7 +8999,7 @@
       ],
       "ip": "162.214.159.182",
       "key": "winnersvoyagetours.com",
-      "last_seen": "2026-12-13T21:18:29.402Z",
+      "last_seen": "2026-12-16T23:42:04.658Z",
       "queries": [
         "Q3a_adobe_html",
         "Q3b_utils_pdfviewer"
@@ -9377,8 +9378,8 @@
     }
   },
   "meta": {
-    "last_run": "2026-12-16T17:06:30Z",
-    "last_success": "2026-12-16T17:06:30Z",
-    "window_hours": 13
+    "last_run": "2026-12-16T23:59:03Z",
+    "last_success": "2026-12-16T23:59:03Z",
+    "window_hours": 8
   }
 }
