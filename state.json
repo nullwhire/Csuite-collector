@@ -549,7 +549,7 @@
       ],
       "ip": "204.11.59.228",
       "key": "airconalgarve.com",
-      "last_seen": "2026-12-17T16:38:39.111Z",
+      "last_seen": "2026-12-18T08:02:17.158Z",
       "queries": [
         "Q1c_icon"
       ],
@@ -560,13 +560,16 @@
         "https://airconalgarve.com/ftx/ex1ygo-1792557274-3057a9d82bed/",
         "https://airconalgarve.com/ftx/3rzgkh-1795066522-ca8e91149bea/",
         "https://airconalgarve.com/ftx/merwu6-1796361233-daf3e9fe9545/",
-        "https://airconalgarve.com/ftx/6z7jnl-1797525506-bfa5462e13a2/"
+        "https://airconalgarve.com/ftx/6z7jnl-1797525506-bfa5462e13a2/",
+        "https://airconalgarve.com/ftx/f6kbde-1797580926-770b820e1efc/"
       ],
       "uuids": [
         "01a15cbd-4b2a-71fa-8dd1-821a68b65ede",
         "01a1f24d-64ce-7092-97ee-2fdd1035b78c",
         "01a23f79-1e46-7779-8cc7-9ed8ff728649",
-        "01a284de-81a9-715f-b2b5-a35ce611fb32"
+        "01a284de-81a9-715f-b2b5-a35ce611fb32",
+        "01a2882c-1901-74dd-a888-71089bfacda3",
+        "01a287f3-6edc-7122-bcbb-f01fab040ff6"
       ]
     },
     "akalabar.com.br": {
@@ -744,7 +747,7 @@
       ],
       "ip": "162.241.3.25",
       "key": "amepiequipamentos.com.br",
-      "last_seen": "2026-12-17T16:38:28.789Z",
+      "last_seen": "2026-12-18T07:00:24.435Z",
       "queries": [
         "Q1c_icon"
       ],
@@ -755,13 +758,15 @@
         "https://amepiequipamentos.com.br/ftx/u3l6yv-1792557253-10e98fae77d6/",
         "https://amepiequipamentos.com.br/ftx/jkt8h2-1795066565-e0526a18d5ba/",
         "https://amepiequipamentos.com.br/ftx/klh73j-1795229953-04b0bc390e29/",
-        "https://amepiequipamentos.com.br/ftx/ykq48w-1797525500-2c42ad84f832/"
+        "https://amepiequipamentos.com.br/ftx/ykq48w-1797525500-2c42ad84f832/",
+        "https://amepiequipamentos.com.br/ftx/vf94da-1797577216-2ae12567755b/"
       ],
       "uuids": [
         "01a15cbc-fa5b-73fe-8401-b8eded5674f8",
         "01a1f24e-1039-763b-afb2-554d68f6831c",
         "01a1fc0b-28a6-72e0-b04a-2169ff5cee12",
-        "01a284de-67ee-761e-a0ef-0df5286752bb"
+        "01a284de-67ee-761e-a0ef-0df5286752bb",
+        "01a287f3-8bba-7789-aaab-79aaf4abd3e8"
       ]
     },
     "amigosport.in": {
@@ -1273,7 +1278,7 @@
       ],
       "ip": "162.241.27.245",
       "key": "bncs.co.mz",
-      "last_seen": "2026-12-17T08:13:58.967Z",
+      "last_seen": "2026-12-18T08:02:37.995Z",
       "queries": [
         "Q3a_adobe_html",
         "Q3b_utils_pdfviewer"
@@ -1285,7 +1290,9 @@
         "https://bncs.co.mz/Adobe_R.html"
       ],
       "uuids": [
-        "01a28310-89a8-77ba-b33f-9e553fabac03"
+        "01a28310-89a8-77ba-b33f-9e553fabac03",
+        "01a2882c-2354-703c-a893-f5dbb39c5747",
+        "01a287f3-bc44-723e-86f9-d80c73881eff"
       ]
     },
     "bolsasgotadagua.com": {
@@ -3419,7 +3426,7 @@
       ],
       "ip": "216.198.79.67",
       "key": "flhealthlicense-tawny.vercel.app",
-      "last_seen": "2026-12-05T01:16:36.744Z",
+      "last_seen": "2026-12-18T05:13:47.506Z",
       "queries": [
         "Q3b_utils_pdfviewer"
       ],
@@ -3810,7 +3817,7 @@
       ],
       "ip": "172.67.164.84",
       "key": "gigarush.com",
-      "last_seen": "2026-12-17T16:34:52.805Z",
+      "last_seen": "2026-12-18T08:02:27.040Z",
       "queries": [
         "Q1c_icon"
       ],
@@ -3830,7 +3837,9 @@
         "01a18a6e-56a0-7251-89fe-20bf5fc1acc9",
         "01a1b8c6-0f76-70d8-966a-efd3e20a96ec",
         "01a1f264-cdc2-729d-b3ae-6f4b79286ced",
-        "01a284db-1efd-7177-8bde-2456aed98f35"
+        "01a284db-1efd-7177-8bde-2456aed98f35",
+        "01a2882c-1f9c-704b-931b-6297033e9e9b",
+        "01a287f3-b14c-712a-9b84-292d4a58369a"
       ]
     },
     "gine-gray.vercel.app": {
@@ -5818,7 +5827,7 @@
       ],
       "ip": "208.85.7.205",
       "key": "mncacompany.com",
-      "last_seen": "2026-12-17T16:33:10.486Z",
+      "last_seen": "2026-12-18T08:02:15.216Z",
       "queries": [
         "Q1c_icon"
       ],
@@ -5829,13 +5838,16 @@
         "https://mncacompany.com/ftx/iu1mv6-1792293261-6cd6cc03c2b2/",
         "https://mncacompany.com/ftx/rvify3-1792557620-fab9b9a94d0f/",
         "https://mncacompany.com/ftx/6zlo8w-1795070732-da3494602017/",
-        "https://mncacompany.com/ftx/pn0t8q-1797525177-f2cc86a37d35/"
+        "https://mncacompany.com/ftx/pn0t8q-1797525177-f2cc86a37d35/",
+        "https://mncacompany.com/ftx/1uwi3d-1797580924-cf59324d738f/"
       ],
       "uuids": [
         "01a14d00-d235-76eb-8920-6c3741938719",
         "01a15cc2-9d21-705d-b356-b74b1f382ae8",
         "01a1f28d-a5a0-7668-8384-add98ead9a14",
-        "01a284d9-803a-74fe-b391-02c0a524cbc9"
+        "01a284d9-803a-74fe-b391-02c0a524cbc9",
+        "01a2882c-1c69-77ce-814d-9378f7cb4c0d",
+        "01a287f3-9316-72fc-ba59-96cb547f5052"
       ]
     },
     "mohajonbd.com": {
@@ -7102,7 +7114,7 @@
       ],
       "ip": "213.136.93.167",
       "key": "prsnrw.de",
-      "last_seen": "2026-11-23T23:29:32.709Z",
+      "last_seen": "2026-12-18T09:36:57.588Z",
       "queries": [
         "Q3b_utils_pdfviewer"
       ],
@@ -7775,7 +7787,7 @@
       ],
       "ip": "69.48.178.95",
       "key": "rxpro1.com",
-      "last_seen": "2026-12-18T04:30:32.088Z",
+      "last_seen": "2026-12-18T12:12:05.989Z",
       "queries": [
         "Q3b_utils_pdfviewer"
       ],
@@ -7787,7 +7799,8 @@
       ],
       "uuids": [
         "01a2876a-5a1b-768f-a98c-65c8ef28bcc3",
-        "01a286aa-b4dc-702b-bdc3-56307251e659"
+        "01a286aa-b4dc-702b-bdc3-56307251e659",
+        "01a28910-ec0e-75ec-aa22-28f72c3480bd"
       ]
     },
     "s3.us-east-1.amazonaws.com/amznadobe.bamv8": {
@@ -9098,7 +9111,7 @@
       ],
       "ip": "162.241.218.217",
       "key": "whisperingjessie.com",
-      "last_seen": "2026-12-17T16:29:45.101Z",
+      "last_seen": "2026-12-18T08:02:28.977Z",
       "queries": [
         "Q1c_icon"
       ],
@@ -9108,13 +9121,16 @@
         "https://whisperingjessie.com/ftx/om8ed4-1790761233-641f025b68d2/",
         "https://whisperingjessie.com/ftx/8phj1r-1792557977-13f076837966/",
         "https://whisperingjessie.com/ftx/av60io-1796328338-ed426927cdb0/",
-        "https://whisperingjessie.com/ftx/uwy51a-1797524978-425ab75ddac7/"
+        "https://whisperingjessie.com/ftx/uwy51a-1797524978-425ab75ddac7/",
+        "https://whisperingjessie.com/ftx/djk15i-1797580940-ac1099f1cf19/"
       ],
       "uuids": [
         "01a0f1af-e24b-73a8-90eb-da052110e4df",
         "01a15cc8-04b7-71f5-99fc-4a315562ef1b",
         "01a23d83-1a7c-7532-a639-800b06cc6a34",
-        "01a284d6-73cb-77d2-bc7c-4555a7198541"
+        "01a284d6-73cb-77d2-bc7c-4555a7198541",
+        "01a2882c-19bd-752e-8992-60789b10e947",
+        "01a287f3-8388-7433-a611-2f21487169f2"
       ]
     },
     "whyoffshore.org": {
@@ -9533,8 +9549,8 @@
     }
   },
   "meta": {
-    "last_run": "2026-12-18T05:11:44Z",
-    "last_success": "2026-12-18T05:11:44Z",
+    "last_run": "2026-12-18T12:34:33Z",
+    "last_success": "2026-12-18T12:34:33Z",
     "window_hours": 9
   }
 }

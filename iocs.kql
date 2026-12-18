@@ -1,7 +1,7 @@
-// CSuite candidate IOCs, generated 2026-12-18T05:11:44Z by collect.py
+// CSuite candidate IOCs, generated 2026-12-18T12:34:33Z by collect.py
 // Heuristic candidates, NOT verified as malicious.
 // Minimum confidence: low. Excludes status=false_positive.
-// domains: 352 | ips: 0 | urls: 460
+// domains: 352 | ips: 0 | urls: 464
 let csuite_domains = dynamic([
     "06webmeet.us",
     "1yz.com",
@@ -415,6 +415,7 @@ let csuite_urls = dynamic([
     "https://airconalgarve.com/ftx/3rzgkh-1795066522-ca8e91149bea/",
     "https://airconalgarve.com/ftx/6z7jnl-1797525506-bfa5462e13a2/",
     "https://airconalgarve.com/ftx/ex1ygo-1792557274-3057a9d82bed/",
+    "https://airconalgarve.com/ftx/f6kbde-1797580926-770b820e1efc/",
     "https://airconalgarve.com/ftx/merwu6-1796361233-daf3e9fe9545/",
     "https://akalabar.com.br/installer/index.html",
     "https://akalabar.com.br/securedocs/open.adobe.html",
@@ -426,6 +427,7 @@ let csuite_urls = dynamic([
     "https://amepiequipamentos.com.br/ftx/jkt8h2-1795066565-e0526a18d5ba/",
     "https://amepiequipamentos.com.br/ftx/klh73j-1795229953-04b0bc390e29/",
     "https://amepiequipamentos.com.br/ftx/u3l6yv-1792557253-10e98fae77d6/",
+    "https://amepiequipamentos.com.br/ftx/vf94da-1797577216-2ae12567755b/",
     "https://amepiequipamentos.com.br/ftx/ykq48w-1797525500-2c42ad84f832/",
     "https://amigosport.in/adb/index.html",
     "https://amjscreenprinting.com/wp-admin/docs-bg2/PDFdirect.html",
@@ -625,6 +627,7 @@ let csuite_urls = dynamic([
     "https://met.team/f423vt-1794113154-271b784536df/",
     "https://met.team/xicqp6-1794115705-535ab39f9dc1/",
     "https://mhwilson1988.org/wp-content/klelkejkr/adobe.html",
+    "https://mncacompany.com/ftx/1uwi3d-1797580924-cf59324d738f/",
     "https://mncacompany.com/ftx/6zlo8w-1795070732-da3494602017/",
     "https://mncacompany.com/ftx/iu1mv6-1792293261-6cd6cc03c2b2/",
     "https://mncacompany.com/ftx/pn0t8q-1797525177-f2cc86a37d35/",
@@ -772,6 +775,7 @@ let csuite_urls = dynamic([
     "https://weathered-boat-5061.madison-6e0.workers.dev/",
     "https://whisperingjessie.com/ftx/8phj1r-1792557977-13f076837966/",
     "https://whisperingjessie.com/ftx/av60io-1796328338-ed426927cdb0/",
+    "https://whisperingjessie.com/ftx/djk15i-1797580940-ac1099f1cf19/",
     "https://whisperingjessie.com/ftx/om8ed4-1790761233-641f025b68d2/",
     "https://whisperingjessie.com/ftx/uwy51a-1797524978-425ab75ddac7/",
     "https://whyoffshore.org/old/Adobe_Installer.html",
