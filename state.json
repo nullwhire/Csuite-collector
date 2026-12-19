@@ -583,7 +583,7 @@
       ],
       "ip": "216.172.172.29",
       "key": "akalabar.com.br",
-      "last_seen": "2026-12-18T01:13:36.054Z",
+      "last_seen": "2026-12-19T01:04:25.863Z",
       "queries": [
         "Q3b_utils_pdfviewer"
       ],
@@ -592,7 +592,8 @@
       "title": "PDF Viewer",
       "urls": [
         "https://akalabar.com.br/installer/index.html",
-        "https://akalabar.com.br/securedocs/open.adobe.html"
+        "https://akalabar.com.br/securedocs/open.adobe.html",
+        "https://akalabar.com.br/docs/open.adobe.html"
       ],
       "uuids": [
         "01a2635e-1b9b-754d-8c4c-e2529f0efc09",
@@ -600,7 +601,8 @@
         "01a28253-1541-710c-b427-da9ab34a63f4",
         "01a28186-cd0f-74c6-adbc-bffa2008769f",
         "01a28561-b31e-7221-85e6-01d76bce30d8",
-        "01a286b6-0d6e-75fb-aed0-b3ea0b4b9940"
+        "01a286b6-0d6e-75fb-aed0-b3ea0b4b9940",
+        "01a28bd4-0158-72bf-81bb-8b4b8639f4f1"
       ]
     },
     "aligra.net": {
@@ -4126,6 +4128,30 @@
         "01a133fa-956c-76aa-a010-5558efc90d33"
       ]
     },
+    "hawaiiprize.com": {
+      "asn": "AS22612",
+      "confidence": "medium",
+      "first_run": "2026-12-19T05:01:16Z",
+      "first_seen": "2026-12-19T01:01:02.306Z",
+      "hosts": [
+        "hawaiiprize.com"
+      ],
+      "ip": "199.192.27.207",
+      "key": "hawaiiprize.com",
+      "last_seen": "2026-12-19T01:01:02.306Z",
+      "queries": [
+        "Q3b_utils_pdfviewer"
+      ],
+      "scope": "host",
+      "status": "new",
+      "title": "PDF Viewer",
+      "urls": [
+        "https://hawaiiprize.com/akpbel/"
+      ],
+      "uuids": [
+        "01a28bd0-ea0b-7665-9a96-953b3d800d14"
+      ]
+    },
     "heallthlicensepdf-viewer.vercel.app": {
       "asn": "AS16509",
       "confidence": "medium",
@@ -5323,7 +5349,7 @@
       ],
       "ip": "64.29.17.195",
       "key": "lawprojnow.vercel.app",
-      "last_seen": "2026-12-18T17:53:10.934Z",
+      "last_seen": "2026-12-19T01:02:57.683Z",
       "queries": [
         "Q3b_utils_pdfviewer"
       ],
@@ -5334,7 +5360,8 @@
         "https://lawprojnow.vercel.app/"
       ],
       "uuids": [
-        "01a28a49-396a-77fa-b40c-6eebe6dd2b00"
+        "01a28a49-396a-77fa-b40c-6eebe6dd2b00",
+        "01a28bd2-b3bc-72b6-9e8f-bd06735bf44c"
       ]
     },
     "legaljogja.com": {
@@ -9583,8 +9610,8 @@
     }
   },
   "meta": {
-    "last_run": "2026-12-18T21:53:58Z",
-    "last_success": "2026-12-18T21:53:58Z",
-    "window_hours": 11
+    "last_run": "2026-12-19T05:01:16Z",
+    "last_success": "2026-12-19T05:01:16Z",
+    "window_hours": 9
   }
 }
