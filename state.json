@@ -3704,6 +3704,31 @@
         "01a193f9-392a-77a5-8e13-90d39c75a079"
       ]
     },
+    "fmclassicos.com": {
+      "asn": "AS34762",
+      "confidence": "high",
+      "first_run": "2026-12-19T16:57:51Z",
+      "first_seen": "2026-12-19T13:05:03.592Z",
+      "hosts": [
+        "fmclassicos.com"
+      ],
+      "ip": "62.193.192.238",
+      "key": "fmclassicos.com",
+      "last_seen": "2026-12-19T13:05:03.592Z",
+      "queries": [
+        "Q3a_adobe_html",
+        "Q3b_utils_pdfviewer"
+      ],
+      "scope": "host",
+      "status": "new",
+      "title": "PDF Viewer",
+      "urls": [
+        "https://fmclassicos.com/doc/Adobe_Installer.html"
+      ],
+      "uuids": [
+        "01a28e67-d0db-74db-9256-1fb9d00c90ae"
+      ]
+    },
     "fourbrixsolar.com": {
       "asn": "AS26496",
       "confidence": "high",
@@ -5375,7 +5400,7 @@
       ],
       "ip": "64.29.17.195",
       "key": "lawprojnow.vercel.app",
-      "last_seen": "2026-12-19T01:02:57.683Z",
+      "last_seen": "2026-12-19T12:03:35.862Z",
       "queries": [
         "Q3b_utils_pdfviewer"
       ],
@@ -5387,7 +5412,8 @@
       ],
       "uuids": [
         "01a28a49-396a-77fa-b40c-6eebe6dd2b00",
-        "01a28bd2-b3bc-72b6-9e8f-bd06735bf44c"
+        "01a28bd2-b3bc-72b6-9e8f-bd06735bf44c",
+        "01a28e2f-826a-761f-a6cf-512309497c7e"
       ]
     },
     "legaljogja.com": {
@@ -9636,8 +9662,8 @@
     }
   },
   "meta": {
-    "last_run": "2026-12-19T11:55:53Z",
-    "last_success": "2026-12-19T11:55:53Z",
-    "window_hours": 8
+    "last_run": "2026-12-19T16:57:51Z",
+    "last_success": "2026-12-19T16:57:51Z",
+    "window_hours": 7
   }
 }
