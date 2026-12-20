@@ -1306,7 +1306,7 @@
       ],
       "ip": "162.241.27.245",
       "key": "bncs.co.mz",
-      "last_seen": "2026-12-18T19:20:40.857Z",
+      "last_seen": "2026-12-20T18:23:42.945Z",
       "queries": [
         "Q3a_adobe_html",
         "Q3b_utils_pdfviewer"
@@ -1321,7 +1321,8 @@
         "01a28310-89a8-77ba-b33f-9e553fabac03",
         "01a2882c-2354-703c-a893-f5dbb39c5747",
         "01a287f3-bc44-723e-86f9-d80c73881eff",
-        "01a28a98-d7c1-743f-afe9-8d620fdd4aad"
+        "01a28a98-d7c1-743f-afe9-8d620fdd4aad",
+        "01a294b1-df8a-77e5-8369-ffe106478863"
       ]
     },
     "bolsasgotadagua.com": {
@@ -4190,7 +4191,7 @@
       ],
       "ip": "199.192.27.207",
       "key": "hawaiiprize.com",
-      "last_seen": "2026-12-20T14:14:05.796Z",
+      "last_seen": "2026-12-20T19:09:17.665Z",
       "queries": [
         "Q3b_utils_pdfviewer"
       ],
@@ -4204,7 +4205,8 @@
         "01a28bd0-ea0b-7665-9a96-953b3d800d14",
         "01a28e22-6a57-740c-adcc-5cceba79945f",
         "01a290de-f70e-760a-9c61-de5bc035fee4",
-        "01a293cd-58e5-7558-b16a-54fcd88ce8e5"
+        "01a293cd-58e5-7558-b16a-54fcd88ce8e5",
+        "01a294db-9684-7799-b3a4-bf332d35e646"
       ]
     },
     "heallthlicensepdf-viewer.vercel.app": {
@@ -9696,8 +9698,8 @@
     }
   },
   "meta": {
-    "last_run": "2026-12-20T17:14:56Z",
-    "last_success": "2026-12-20T17:14:56Z",
-    "window_hours": 7
+    "last_run": "2026-12-20T21:30:01Z",
+    "last_success": "2026-12-20T21:30:01Z",
+    "window_hours": 6
   }
 }
