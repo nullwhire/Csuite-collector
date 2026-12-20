@@ -5375,7 +5375,7 @@
       ],
       "ip": "174.127.120.145",
       "key": "lamanuelamezcal.com",
-      "last_seen": "2026-12-11T16:01:03.043Z",
+      "last_seen": "2026-12-20T05:12:41.849Z",
       "queries": [
         "Q3a_adobe_html"
       ],
@@ -5389,7 +5389,8 @@
         "01a1ce22-4183-721c-a525-202fadef7781",
         "01a1cd4a-39bb-76f3-a21d-6df020d75616",
         "01a21a14-7051-7656-b042-739439694111",
-        "01a265d6-0c89-777e-8f3c-845043e3371a"
+        "01a265d6-0c89-777e-8f3c-845043e3371a",
+        "01a291dd-b5ec-7329-8c09-896849c379fc"
       ]
     },
     "lawprojnow.vercel.app": {
@@ -5402,7 +5403,7 @@
       ],
       "ip": "64.29.17.195",
       "key": "lawprojnow.vercel.app",
-      "last_seen": "2026-12-20T01:01:13.931Z",
+      "last_seen": "2026-12-20T10:30:40.770Z",
       "queries": [
         "Q3b_utils_pdfviewer"
       ],
@@ -5417,7 +5418,8 @@
         "01a28bd2-b3bc-72b6-9e8f-bd06735bf44c",
         "01a28e2f-826a-761f-a6cf-512309497c7e",
         "01a290f7-5854-7493-bbad-f6ebbe9d7baf",
-        "01a290d0-2d09-7432-a9a2-881afcfd3f64"
+        "01a290d0-2d09-7432-a9a2-881afcfd3f64",
+        "01a29300-c61c-721f-bab0-77c66c9415f6"
       ]
     },
     "legaljogja.com": {
@@ -6834,7 +6836,7 @@
       ],
       "ip": "94.102.0.248",
       "key": "oz-karadeniz.com.tr",
-      "last_seen": "2026-12-19T23:02:03.359Z",
+      "last_seen": "2026-12-20T08:54:43.776Z",
       "queries": [
         "Q3b_utils_pdfviewer"
       ],
@@ -6845,7 +6847,8 @@
         "https://oz-karadeniz.com.tr/create/adobenstaller.html"
       ],
       "uuids": [
-        "01a2908a-1986-745a-a6cf-2380fb62ee2a"
+        "01a2908a-1986-745a-a6cf-2380fb62ee2a",
+        "01a292a8-fb71-728e-9f9a-2aac20d60616"
       ]
     },
     "ozan.life": {
@@ -7745,7 +7748,7 @@
       ],
       "ip": "66.116.239.171",
       "key": "resourcer.club",
-      "last_seen": "2026-12-17T19:30:36.788Z",
+      "last_seen": "2026-12-20T10:02:33.974Z",
       "queries": [
         "Q3b_utils_pdfviewer"
       ],
@@ -7761,7 +7764,8 @@
         "01a28187-1e19-773b-b98f-c47de7da0ba2",
         "01a282cd-35d0-74ef-9fa7-111afa0eb89f",
         "01a282cc-ff85-763f-8ddc-5f3fd53ab70c",
-        "01a2857c-0c0a-769a-9131-76a84fe57a85"
+        "01a2857c-0c0a-769a-9131-76a84fe57a85",
+        "01a292e7-0866-75cf-9b98-30e62b818749"
       ]
     },
     "resourcespackett.help": {
@@ -9690,8 +9694,8 @@
     }
   },
   "meta": {
-    "last_run": "2026-12-20T04:52:01Z",
-    "last_success": "2026-12-20T04:52:01Z",
+    "last_run": "2026-12-20T12:02:55Z",
+    "last_success": "2026-12-20T12:02:55Z",
     "window_hours": 9
   }
 }
