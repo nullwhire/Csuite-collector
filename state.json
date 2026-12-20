@@ -3714,7 +3714,7 @@
       ],
       "ip": "62.193.192.238",
       "key": "fmclassicos.com",
-      "last_seen": "2026-12-19T13:05:03.592Z",
+      "last_seen": "2026-12-19T22:47:19.787Z",
       "queries": [
         "Q3a_adobe_html",
         "Q3b_utils_pdfviewer"
@@ -3726,7 +3726,8 @@
         "https://fmclassicos.com/doc/Adobe_Installer.html"
       ],
       "uuids": [
-        "01a28e67-d0db-74db-9256-1fb9d00c90ae"
+        "01a28e67-d0db-74db-9256-1fb9d00c90ae",
+        "01a2907c-9be7-7348-accd-91c0f86527ce"
       ]
     },
     "fourbrixsolar.com": {
@@ -4188,7 +4189,7 @@
       ],
       "ip": "199.192.27.207",
       "key": "hawaiiprize.com",
-      "last_seen": "2026-12-19T11:49:17.616Z",
+      "last_seen": "2026-12-20T00:34:28.471Z",
       "queries": [
         "Q3b_utils_pdfviewer"
       ],
@@ -4200,7 +4201,8 @@
       ],
       "uuids": [
         "01a28bd0-ea0b-7665-9a96-953b3d800d14",
-        "01a28e22-6a57-740c-adcc-5cceba79945f"
+        "01a28e22-6a57-740c-adcc-5cceba79945f",
+        "01a290de-f70e-760a-9c61-de5bc035fee4"
       ]
     },
     "heallthlicensepdf-viewer.vercel.app": {
@@ -5400,7 +5402,7 @@
       ],
       "ip": "64.29.17.195",
       "key": "lawprojnow.vercel.app",
-      "last_seen": "2026-12-19T12:03:35.862Z",
+      "last_seen": "2026-12-20T01:01:13.931Z",
       "queries": [
         "Q3b_utils_pdfviewer"
       ],
@@ -5413,7 +5415,9 @@
       "uuids": [
         "01a28a49-396a-77fa-b40c-6eebe6dd2b00",
         "01a28bd2-b3bc-72b6-9e8f-bd06735bf44c",
-        "01a28e2f-826a-761f-a6cf-512309497c7e"
+        "01a28e2f-826a-761f-a6cf-512309497c7e",
+        "01a290f7-5854-7493-bbad-f6ebbe9d7baf",
+        "01a290d0-2d09-7432-a9a2-881afcfd3f64"
       ]
     },
     "legaljogja.com": {
@@ -6818,6 +6822,30 @@
       ],
       "uuids": [
         "01a1cee1-d31c-70ae-8e1f-9051de423e43"
+      ]
+    },
+    "oz-karadeniz.com.tr": {
+      "asn": "AS51559",
+      "confidence": "medium",
+      "first_run": "2026-12-20T04:52:01Z",
+      "first_seen": "2026-12-19T23:02:03.359Z",
+      "hosts": [
+        "oz-karadeniz.com.tr"
+      ],
+      "ip": "94.102.0.248",
+      "key": "oz-karadeniz.com.tr",
+      "last_seen": "2026-12-19T23:02:03.359Z",
+      "queries": [
+        "Q3b_utils_pdfviewer"
+      ],
+      "scope": "host",
+      "status": "new",
+      "title": "PDF Viewer",
+      "urls": [
+        "https://oz-karadeniz.com.tr/create/adobenstaller.html"
+      ],
+      "uuids": [
+        "01a2908a-1986-745a-a6cf-2380fb62ee2a"
       ]
     },
     "ozan.life": {
@@ -9662,8 +9690,8 @@
     }
   },
   "meta": {
-    "last_run": "2026-12-19T21:12:20Z",
-    "last_success": "2026-12-19T21:12:20Z",
-    "window_hours": 6
+    "last_run": "2026-12-20T04:52:01Z",
+    "last_success": "2026-12-20T04:52:01Z",
+    "window_hours": 9
   }
 }
