@@ -4989,11 +4989,12 @@
       "first_run": "2026-12-16T17:06:30Z",
       "first_seen": "2026-12-16T16:00:29.803Z",
       "hosts": [
-        "jowvi.vu"
+        "jowvi.vu",
+        "check.jowvi.vu"
       ],
       "ip": "188.114.97.3",
       "key": "jowvi.vu",
-      "last_seen": "2026-12-16T16:00:29.803Z",
+      "last_seen": "2026-12-21T14:23:51.675Z",
       "queries": [
         "Q3a_adobe_html"
       ],
@@ -5001,10 +5002,15 @@
       "status": "new",
       "title": "Attention Required! | Cloudflare",
       "urls": [
-        "http://jowvi.vu//Adobe_Installer.html"
+        "http://jowvi.vu//Adobe_Installer.html",
+        "https://check.jowvi.vu/Adobe_Installer.html"
       ],
       "uuids": [
-        "01a27f95-3cbe-736f-9e77-e5edc81dc63a"
+        "01a27f95-3cbe-736f-9e77-e5edc81dc63a",
+        "01a298fc-ac49-7040-9043-388e54b804c3",
+        "01a298f9-d19d-742f-b732-baef8b892944",
+        "01a298f8-238f-743b-bafa-0dedb3d9b29c",
+        "01a298f7-ca5d-71b9-af17-cbdc93e81898"
       ]
     },
     "jqxzeo.sbs": {
@@ -8048,6 +8054,30 @@
         "01a1f9bf-2813-760c-8bee-14ced946ac4e"
       ]
     },
+    "securedeskassist.com": {
+      "asn": "AS13335",
+      "confidence": "medium",
+      "first_run": "2026-12-21T15:00:15Z",
+      "first_seen": "2026-12-21T13:21:14.528Z",
+      "hosts": [
+        "securedeskassist.com"
+      ],
+      "ip": "2606:4700:3030::6815:e79",
+      "key": "securedeskassist.com",
+      "last_seen": "2026-12-21T13:21:14.528Z",
+      "queries": [
+        "Q3a_adobe_html"
+      ],
+      "scope": "host",
+      "status": "new",
+      "title": "404 Not Found",
+      "urls": [
+        "https://securedeskassist.com/file/adobe_Installer.html]Untitled"
+      ],
+      "uuids": [
+        "01a298c3-375f-755b-bef2-c9464b5ca281"
+      ]
+    },
     "shrishyamsevasansthan.com": {
       "asn": "AS46606",
       "confidence": "high",
@@ -9700,8 +9730,8 @@
     }
   },
   "meta": {
-    "last_run": "2026-12-21T05:27:26Z",
-    "last_success": "2026-12-21T05:27:26Z",
-    "window_hours": 9
+    "last_run": "2026-12-21T15:00:15Z",
+    "last_success": "2026-12-21T15:00:15Z",
+    "window_hours": 11
   }
 }
