@@ -1306,7 +1306,7 @@
       ],
       "ip": "162.241.27.245",
       "key": "bncs.co.mz",
-      "last_seen": "2026-12-21T00:54:10.081Z",
+      "last_seen": "2026-12-21T15:11:13.437Z",
       "queries": [
         "Q3a_adobe_html",
         "Q3b_utils_pdfviewer"
@@ -1323,7 +1323,9 @@
         "01a287f3-bc44-723e-86f9-d80c73881eff",
         "01a28a98-d7c1-743f-afe9-8d620fdd4aad",
         "01a294b1-df8a-77e5-8369-ffe106478863",
-        "01a29617-4e83-77f8-bfd1-906c3ea9f897"
+        "01a29617-4e83-77f8-bfd1-906c3ea9f897",
+        "01a29927-abdc-7022-8b09-569bd568ac78",
+        "01a29927-8ddf-70aa-98fe-16c9c40e82c4"
       ]
     },
     "bolsasgotadagua.com": {
@@ -3716,7 +3718,7 @@
       ],
       "ip": "62.193.192.238",
       "key": "fmclassicos.com",
-      "last_seen": "2026-12-21T01:08:53.020Z",
+      "last_seen": "2026-12-21T16:41:38.767Z",
       "queries": [
         "Q3a_adobe_html",
         "Q3b_utils_pdfviewer"
@@ -3731,7 +3733,8 @@
         "01a28e67-d0db-74db-9256-1fb9d00c90ae",
         "01a2907c-9be7-7348-accd-91c0f86527ce",
         "01a293eb-c0e8-74d9-ab65-ac9b7a8ea294",
-        "01a29624-d160-770c-8c55-a3106489a3a3"
+        "01a29624-d160-770c-8c55-a3106489a3a3",
+        "01a2997a-d383-72e8-bd5b-155a2fff1cea"
       ]
     },
     "fourbrixsolar.com": {
@@ -8634,6 +8637,30 @@
         "01a1be01-6c86-7268-8bd9-7520835d91c0"
       ]
     },
+    "temitofreight.co.tz": {
+      "asn": "AS55293",
+      "confidence": "medium",
+      "first_run": "2026-12-22T00:27:40Z",
+      "first_seen": "2026-12-21T19:26:08.807Z",
+      "hosts": [
+        "temitofreight.co.tz"
+      ],
+      "ip": "68.66.220.30",
+      "key": "temitofreight.co.tz",
+      "last_seen": "2026-12-21T19:26:08.807Z",
+      "queries": [
+        "Q3a_adobe_html"
+      ],
+      "scope": "host",
+      "status": "new",
+      "title": "temitofreight.co.tz",
+      "urls": [
+        "https://temitofreight.co.tz/rsvv/Adobe_Installer.html"
+      ],
+      "uuids": [
+        "01a29a11-1601-7566-b038-e7f84c5184f2"
+      ]
+    },
     "texasaircraftexpo.com": {
       "asn": "AS46606",
       "confidence": "high",
@@ -9473,6 +9500,30 @@
         "01a1d967-ac13-765b-b9bd-0f5fdaa6585d"
       ]
     },
+    "xcellservices.com": {
+      "asn": "AS36454",
+      "confidence": "medium",
+      "first_run": "2026-12-22T00:27:40Z",
+      "first_seen": "2026-12-21T16:54:27.874Z",
+      "hosts": [
+        "xcellservices.com"
+      ],
+      "ip": "192.250.227.27",
+      "key": "xcellservices.com",
+      "last_seen": "2026-12-21T16:54:27.874Z",
+      "queries": [
+        "Q3b_utils_pdfviewer"
+      ],
+      "scope": "host",
+      "status": "new",
+      "title": "PDF Viewer",
+      "urls": [
+        "https://xcellservices.com/entry/Adobe_reader.html"
+      ],
+      "uuids": [
+        "01a29986-6e4a-7708-94c2-4897ea20a425"
+      ]
+    },
     "xureto.shop": {
       "asn": "AS393960",
       "confidence": "high",
@@ -9730,8 +9781,8 @@
     }
   },
   "meta": {
-    "last_run": "2026-12-21T15:00:15Z",
-    "last_success": "2026-12-21T15:00:15Z",
+    "last_run": "2026-12-22T00:27:40Z",
+    "last_success": "2026-12-22T00:27:40Z",
     "window_hours": 11
   }
 }
