@@ -1,7 +1,7 @@
-// CSuite candidate IOCs, generated 2026-12-23T05:53:04Z by collect.py
+// CSuite candidate IOCs, generated 2026-12-23T13:38:26Z by collect.py
 // Heuristic candidates, NOT verified as malicious.
 // Minimum confidence: low. Excludes status=false_positive.
-// domains: 363 | ips: 0 | urls: 482
+// domains: 363 | ips: 0 | urls: 483
 let csuite_domains = dynamic([
     "06webmeet.us",
     "1yz.com",
@@ -383,6 +383,7 @@ let csuite_urls = dynamic([
     "http://flamesnowcrate.mypi.co/secure/Adobe_Installer.html",
     "http://jowvi.vu//Adobe_Installer.html",
     "http://luxfab.luxe/Adobe_Installer.html",
+    "http://mentallevel.es/downloadpath/adobenstaller.html",
     "http://mohajonbd.com/br/Adobe_Installer.html",
     "http://naariebeautysalon.com/meet/eDocusign.php",
     "http://peputragroup.com/Adobe_Installer.html",

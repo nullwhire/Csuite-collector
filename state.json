@@ -4438,7 +4438,7 @@
       ],
       "ip": "216.198.79.3",
       "key": "healthlicensefl.vercel.app",
-      "last_seen": "2026-11-14T17:44:36.586Z",
+      "last_seen": "2026-12-23T09:21:41.648Z",
       "queries": [
         "Q3b_utils_pdfviewer"
       ],
@@ -5843,11 +5843,12 @@
       "first_run": "2026-12-22T22:59:06Z",
       "first_seen": "2026-12-22T19:00:48.428Z",
       "hosts": [
-        "www.mentallevel.es"
+        "www.mentallevel.es",
+        "mentallevel.es"
       ],
       "ip": "158.255.238.182",
       "key": "mentallevel.es",
-      "last_seen": "2026-12-23T04:30:37.420Z",
+      "last_seen": "2026-12-23T12:07:52.409Z",
       "queries": [
         "Q3b_utils_pdfviewer"
       ],
@@ -5856,12 +5857,15 @@
       "title": "PDF Viewer",
       "urls": [
         "http://www.mentallevel.es/downloadpath/adobenstaller.html",
-        "https://www.mentallevel.es/downloadpath/adobenstaller.html"
+        "https://www.mentallevel.es/downloadpath/adobenstaller.html",
+        "http://mentallevel.es/downloadpath/adobenstaller.html"
       ],
       "uuids": [
         "01a29f20-66a8-73cb-aa91-b590c40731f6",
         "01a2a12a-2fe3-74dd-b08a-069a09c234b6",
-        "01a2a06a-4444-7123-bff5-19c3e5df5b12"
+        "01a2a06a-4444-7123-bff5-19c3e5df5b12",
+        "01a2a2cc-d772-728f-bc45-06ddeac16ab5",
+        "01a2a260-058d-70ce-a3f0-e793903ea86f"
       ]
     },
     "mequadrado.pt": {
@@ -6223,7 +6227,7 @@
       ],
       "ip": "213.136.93.167",
       "key": "mx-flow.de",
-      "last_seen": "2026-11-17T16:09:09.709Z",
+      "last_seen": "2026-12-23T07:06:35.010Z",
       "queries": [
         "Q3b_utils_pdfviewer"
       ],
@@ -9589,7 +9593,7 @@
       ],
       "ip": "192.250.227.27",
       "key": "xcellservices.com",
-      "last_seen": "2026-12-22T12:15:18.906Z",
+      "last_seen": "2026-12-23T10:02:03.262Z",
       "queries": [
         "Q3b_utils_pdfviewer"
       ],
@@ -9603,7 +9607,8 @@
         "01a29986-6e4a-7708-94c2-4897ea20a425",
         "01a29dad-34bf-735f-af61-d6f88ae6c5d1",
         "01a29c03-efe7-7099-9b92-9ba281cc53f8",
-        "01a29b45-7b5b-7639-ae9e-2fc0769c42f1"
+        "01a29b45-7b5b-7639-ae9e-2fc0769c42f1",
+        "01a2a259-ac03-70f2-ba98-e92b86a791e8"
       ]
     },
     "xureto.shop": {
@@ -9864,8 +9869,8 @@
     }
   },
   "meta": {
-    "last_run": "2026-12-23T05:53:04Z",
-    "last_success": "2026-12-23T05:53:04Z",
-    "window_hours": 8
+    "last_run": "2026-12-23T13:38:26Z",
+    "last_success": "2026-12-23T13:38:26Z",
+    "window_hours": 9
   }
 }
