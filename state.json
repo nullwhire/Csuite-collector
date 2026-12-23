@@ -2926,6 +2926,30 @@
         "01a1404c-d770-7296-a15a-54dd187f4754"
       ]
     },
+    "e-fax.cfd": {
+      "asn": "AS13335",
+      "confidence": "medium",
+      "first_run": "2026-12-23T22:51:54Z",
+      "first_seen": "2026-12-23T14:10:45.417Z",
+      "hosts": [
+        "e-fax.cfd"
+      ],
+      "ip": "172.67.155.10",
+      "key": "e-fax.cfd",
+      "last_seen": "2026-12-23T14:10:45.417Z",
+      "queries": [
+        "Q3b_utils_pdfviewer"
+      ],
+      "scope": "host",
+      "status": "new",
+      "title": "PDF Viewer",
+      "urls": [
+        "https://e-fax.cfd/correspondence/appsuite/8b0a5445-5648-83e9/"
+      ],
+      "uuids": [
+        "01a2a33d-5e4c-7215-b426-fa2e5da9da85"
+      ]
+    },
     "ecoology.com": {
       "asn": "AS31898",
       "confidence": "low",
@@ -9869,8 +9893,8 @@
     }
   },
   "meta": {
-    "last_run": "2026-12-23T13:38:26Z",
-    "last_success": "2026-12-23T13:38:26Z",
-    "window_hours": 9
+    "last_run": "2026-12-23T22:51:54Z",
+    "last_success": "2026-12-23T22:51:54Z",
+    "window_hours": 11
   }
 }
