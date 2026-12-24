@@ -3320,7 +3320,7 @@
       ],
       "ip": "102.212.246.90",
       "key": "fdihub.com.ng",
-      "last_seen": "2026-10-08T21:36:32.196Z",
+      "last_seen": "2026-12-24T11:00:54.956Z",
       "queries": [
         "Q3a_adobe_html"
       ],
@@ -3330,7 +3330,8 @@
         "https://www.fdihub.com.ng/file/Adobe_Installer.html"
       ],
       "uuids": [
-        "01a11d72-2bdc-7089-95c0-1767c6ff407e"
+        "01a11d72-2bdc-7089-95c0-1767c6ff407e",
+        "01a2a7b5-f3a3-75ea-a7da-28908c5aeb17"
       ]
     },
     "fiddonline.com": {
@@ -9895,8 +9896,8 @@
     }
   },
   "meta": {
-    "last_run": "2026-12-24T05:56:58Z",
-    "last_success": "2026-12-24T05:56:58Z",
+    "last_run": "2026-12-24T13:43:33Z",
+    "last_success": "2026-12-24T13:43:33Z",
     "window_hours": 9
   }
 }
