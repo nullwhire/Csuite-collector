@@ -2081,7 +2081,7 @@
       ],
       "ip": "108.179.194.43",
       "key": "concretosfortex.com",
-      "last_seen": "2026-11-25T08:07:56.505Z",
+      "last_seen": "2026-12-25T16:01:23.674Z",
       "queries": [
         "Q3b_utils_pdfviewer"
       ],
@@ -2093,7 +2093,8 @@
       ],
       "uuids": [
         "01a211be-fd63-773d-8090-5973171f84ad",
-        "01a210bc-f530-773f-b52f-aaa61bad5f88"
+        "01a210bc-f530-773f-b52f-aaa61bad5f88",
+        "01a2adef-5e44-773f-a8ed-06fd0b437922"
       ]
     },
     "contract-quotation89573.s3.us-east-2.amazonaws.com": {
@@ -2877,6 +2878,30 @@
       ],
       "uuids": [
         "01a260c6-cc59-75e0-a3b3-3c94b7865fb4"
+      ]
+    },
+    "downloadfile.space": {
+      "asn": "AS22612",
+      "confidence": "medium",
+      "first_run": "2026-12-25T22:47:42Z",
+      "first_seen": "2026-12-25T16:20:10.916Z",
+      "hosts": [
+        "downloadfile.space"
+      ],
+      "ip": "162.0.209.93",
+      "key": "downloadfile.space",
+      "last_seen": "2026-12-25T16:20:10.916Z",
+      "queries": [
+        "Q3b_utils_pdfviewer"
+      ],
+      "scope": "host",
+      "status": "new",
+      "title": "PDF Viewer",
+      "urls": [
+        "https://downloadfile.space/document-access/documentreview-access-notification-updated.html"
+      ],
+      "uuids": [
+        "01a2ae00-960e-710f-ac3a-951ebd9d0678"
       ]
     },
     "dupintt.com": {
@@ -3984,6 +4009,31 @@
       "uuids": [
         "01a1b174-adb6-708f-8cb9-f600268f0937",
         "01a1b2cf-1e16-723f-b084-36248a562f11"
+      ]
+    },
+    "glapson.com": {
+      "asn": "AS26496",
+      "confidence": "high",
+      "first_run": "2026-12-25T22:47:42Z",
+      "first_seen": "2026-12-25T16:01:13.114Z",
+      "hosts": [
+        "glapson.com"
+      ],
+      "ip": "68.178.174.206",
+      "key": "glapson.com",
+      "last_seen": "2026-12-25T16:01:13.114Z",
+      "queries": [
+        "Q3a_adobe_html",
+        "Q3b_utils_pdfviewer"
+      ],
+      "scope": "host",
+      "status": "new",
+      "title": "PDF Viewer",
+      "urls": [
+        "https://glapson.com/br/Adobe_Installer.html"
+      ],
+      "uuids": [
+        "01a2adef-274e-710a-bb97-2a1a5adcb845"
       ]
     },
     "global-nutri.com": {
@@ -8235,7 +8285,7 @@
       ],
       "ip": "209.124.66.18",
       "key": "smmpanel.today",
-      "last_seen": "2026-12-03T00:46:12.383Z",
+      "last_seen": "2026-12-25T16:20:55.221Z",
       "queries": [
         "Q3a_adobe_html",
         "Q3b_utils_pdfviewer"
@@ -8245,7 +8295,8 @@
       "title": "PDF Viewer",
       "urls": [
         "https://smmpanel.today/New/Adobe_Installer.html",
-        "http://smmpanel.today/New/Adobe_Installer.html"
+        "http://smmpanel.today/New/Adobe_Installer.html",
+        "https://smmpanel.today/new/Adobe_Installer.html"
       ],
       "uuids": [
         "01a213dd-56e6-71f4-8f5f-bdd03cf19ebd",
@@ -8256,7 +8307,8 @@
         "01a21562-5370-71ba-9472-274d536faf77",
         "01a21758-bf3c-756e-9046-38554ba196ce",
         "01a21c8a-41af-76df-8830-a221dbd94657",
-        "01a2395d-9691-7368-b2c8-2dee44b227a7"
+        "01a2395d-9691-7368-b2c8-2dee44b227a7",
+        "01a2ae01-46d4-779e-bbd7-8306a18d09b1"
       ]
     },
     "snowy-night-4c03.idomnich.workers.dev": {
@@ -9926,8 +9978,8 @@
     }
   },
   "meta": {
-    "last_run": "2026-12-25T13:37:01Z",
-    "last_success": "2026-12-25T13:37:01Z",
-    "window_hours": 9
+    "last_run": "2026-12-25T22:47:42Z",
+    "last_success": "2026-12-25T22:47:42Z",
+    "window_hours": 11
   }
 }
