@@ -978,6 +978,31 @@
         "01a24473-86c0-7545-aeda-f425415c42c0"
       ]
     },
+    "aridolandscapings.com": {
+      "asn": "AS965",
+      "confidence": "medium",
+      "first_run": "2026-12-27T22:09:48Z",
+      "first_seen": "2026-12-27T15:32:17.075Z",
+      "hosts": [
+        "aridolandscapings.com"
+      ],
+      "ip": "131.226.4.5",
+      "key": "aridolandscapings.com",
+      "last_seen": "2026-12-27T19:19:32.768Z",
+      "queries": [
+        "Q3b_utils_pdfviewer"
+      ],
+      "scope": "host",
+      "status": "new",
+      "title": "PDF Viewer",
+      "urls": [
+        "https://aridolandscapings.com/project226/"
+      ],
+      "uuids": [
+        "01a2b8f1-8307-70a6-a6db-9795b875d466",
+        "01a2b821-73ac-772f-89a0-d7cd0d9d4175"
+      ]
+    },
     "ashland-energy.com": {
       "asn": "AS23470",
       "confidence": "medium",
@@ -3337,6 +3362,30 @@
       ],
       "uuids": [
         "01a22d41-28f8-76de-8949-7bf7b4d8580c"
+      ]
+    },
+    "esand-uae.com": {
+      "asn": "AS965",
+      "confidence": "medium",
+      "first_run": "2026-12-27T22:09:48Z",
+      "first_seen": "2026-12-27T13:34:21.469Z",
+      "hosts": [
+        "esand-uae.com"
+      ],
+      "ip": "131.226.5.14",
+      "key": "esand-uae.com",
+      "last_seen": "2026-12-27T13:34:21.469Z",
+      "queries": [
+        "Q3b_utils_pdfviewer"
+      ],
+      "scope": "host",
+      "status": "new",
+      "title": "PDF Viewer",
+      "urls": [
+        "https://esand-uae.com/project/"
+      ],
+      "uuids": [
+        "01a2b7b5-82fb-726b-a537-548c2ccfc6e1"
       ]
     },
     "fdihub.com.ng": {
@@ -10003,8 +10052,8 @@
     }
   },
   "meta": {
-    "last_run": "2026-12-27T13:04:23Z",
-    "last_success": "2026-12-27T13:04:23Z",
-    "window_hours": 9
+    "last_run": "2026-12-27T22:09:48Z",
+    "last_success": "2026-12-27T22:09:48Z",
+    "window_hours": 11
   }
 }
