@@ -988,7 +988,7 @@
       ],
       "ip": "131.226.4.5",
       "key": "aridolandscapings.com",
-      "last_seen": "2026-12-27T19:19:32.768Z",
+      "last_seen": "2026-12-28T04:30:35.068Z",
       "queries": [
         "Q3b_utils_pdfviewer"
       ],
@@ -996,11 +996,14 @@
       "status": "new",
       "title": "PDF Viewer",
       "urls": [
-        "https://aridolandscapings.com/project226/"
+        "https://aridolandscapings.com/project226/",
+        "http://aridolandscapings.com/project226/"
       ],
       "uuids": [
         "01a2b8f1-8307-70a6-a6db-9795b875d466",
-        "01a2b821-73ac-772f-89a0-d7cd0d9d4175"
+        "01a2b821-73ac-772f-89a0-d7cd0d9d4175",
+        "01a2bae9-fcc7-711a-98ed-685f049bc331",
+        "01a2ba2a-380d-7476-82aa-e5b9df1086ea"
       ]
     },
     "ashland-energy.com": {
@@ -9333,6 +9336,32 @@
         "01a279ca-f6bd-7017-ab99-d0d718360799"
       ]
     },
+    "uoftmeds1970.ca": {
+      "asn": "AS31898",
+      "confidence": "medium",
+      "first_run": "2026-12-28T06:12:43Z",
+      "first_seen": "2026-12-28T03:22:08.343Z",
+      "hosts": [
+        "uoftmeds1970.ca"
+      ],
+      "ip": "192.185.90.3",
+      "key": "uoftmeds1970.ca",
+      "last_seen": "2026-12-28T04:00:52.169Z",
+      "queries": [
+        "Q3a_adobe_html"
+      ],
+      "scope": "host",
+      "status": "new",
+      "title": "Cloud Share",
+      "urls": [
+        "https://uoftmeds1970.ca/new/Adobe_Installer.html"
+      ],
+      "uuids": [
+        "01a2bace-c8e4-773d-8b02-81a2161a80f7",
+        "01a2bace-c279-74b8-84db-ff784dc05c2a",
+        "01a2baab-3033-70bf-82ff-576e029d500e"
+      ]
+    },
     "valebrothers.com": {
       "asn": "AS54641",
       "confidence": "high",
@@ -10052,8 +10081,8 @@
     }
   },
   "meta": {
-    "last_run": "2026-12-27T22:09:48Z",
-    "last_success": "2026-12-27T22:09:48Z",
-    "window_hours": 11
+    "last_run": "2026-12-28T06:12:43Z",
+    "last_success": "2026-12-28T06:12:43Z",
+    "window_hours": 10
   }
 }
