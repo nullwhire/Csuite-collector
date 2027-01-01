@@ -3346,7 +3346,7 @@
       ],
       "ip": "50.116.87.93",
       "key": "equiperallysolucionatica.com.br",
-      "last_seen": "2026-12-12T00:17:28.681Z",
+      "last_seen": "2027-01-01T04:26:51.690Z",
       "queries": [
         "Q3a_adobe_html",
         "Q3b_utils_pdfviewer"
@@ -3366,7 +3366,8 @@
         "01a18ae4-f207-702a-864c-8da733e70ba9",
         "01a1918f-bf69-706b-8822-7d05ef5da5fb",
         "01a222f9-c672-7361-832e-836c2b8c55db",
-        "01a2679c-7c45-7528-94b7-4bc955f3c49d"
+        "01a2679c-7c45-7528-94b7-4bc955f3c49d",
+        "01a2cf80-06e7-70db-891e-956af4bd527e"
       ]
     },
     "equipodeortopedia.com.mx": {
@@ -8299,6 +8300,31 @@
         "01a298c3-375f-755b-bef2-c9464b5ca281"
       ]
     },
+    "shared-document1.s3.us-east-2.amazonaws.com": {
+      "asn": "AS16509",
+      "confidence": "medium",
+      "first_run": "2027-01-01T06:43:40Z",
+      "first_seen": "2027-01-01T01:02:40.033Z",
+      "hosts": [
+        "shared-document1.s3.us-east-2.amazonaws.com"
+      ],
+      "ip": "52.219.177.58",
+      "key": "shared-document1.s3.us-east-2.amazonaws.com",
+      "last_seen": "2027-01-01T04:30:39.530Z",
+      "queries": [
+        "Q3b_utils_pdfviewer"
+      ],
+      "scope": "host",
+      "status": "new",
+      "title": "PDF Viewer",
+      "urls": [
+        "https://shared-document1.s3.us-east-2.amazonaws.com/Adobe-index.html"
+      ],
+      "uuids": [
+        "01a2cf83-8104-7126-ab6c-c7172d4f0a80",
+        "01a2cec5-17ce-7063-b15f-3da0f34fee34"
+      ]
+    },
     "shrishyamsevasansthan.com": {
       "asn": "AS46606",
       "confidence": "high",
@@ -10107,8 +10133,8 @@
     }
   },
   "meta": {
-    "last_run": "2026-12-31T23:29:52Z",
-    "last_success": "2026-12-31T23:29:52Z",
-    "window_hours": 11
+    "last_run": "2027-01-01T06:43:40Z",
+    "last_success": "2027-01-01T06:43:40Z",
+    "window_hours": 9
   }
 }
