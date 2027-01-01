@@ -4260,6 +4260,31 @@
         "01a10994-1cf4-77e4-b591-42e9a9aca567"
       ]
     },
+    "h2lacindex.com": {
+      "asn": "AS36454",
+      "confidence": "medium",
+      "first_run": "2027-01-01T19:46:08Z",
+      "first_seen": "2027-01-01T13:01:12.407Z",
+      "hosts": [
+        "h2lacindex.com"
+      ],
+      "ip": "190.8.176.130",
+      "key": "h2lacindex.com",
+      "last_seen": "2027-01-01T16:30:31.652Z",
+      "queries": [
+        "Q3b_utils_pdfviewer"
+      ],
+      "scope": "host",
+      "status": "new",
+      "title": "PDF Viewer",
+      "urls": [
+        "https://h2lacindex.com/dettexx/"
+      ],
+      "uuids": [
+        "01a2d216-8f6c-763c-84ca-44e9291d5dbc",
+        "01a2d156-c74e-7068-94b0-b9499f86463d"
+      ]
+    },
     "haidantr.com": {
       "asn": "AS397423",
       "confidence": "medium",
@@ -6871,7 +6896,7 @@
       ],
       "ip": "162.241.85.201",
       "key": "oilmarkgroup.com",
-      "last_seen": "2026-12-03T01:15:28.184Z",
+      "last_seen": "2027-01-01T16:01:37.822Z",
       "queries": [
         "Q3b_utils_pdfviewer"
       ],
@@ -6886,7 +6911,8 @@
         "01a2328a-4491-75e7-b730-bdce38af6acb",
         "01a23978-603c-70d5-9470-fc948b51ecc1",
         "01a23829-da10-76a2-ae27-2cb6519942f7",
-        "01a23565-e907-75d2-ad3f-0a1b9e9c876f"
+        "01a23565-e907-75d2-ad3f-0a1b9e9c876f",
+        "01a2d1fc-1c3b-75f5-9d01-56fbe62ecdaf"
       ]
     },
     "old-glitter-406c.idomnich.workers.dev": {
@@ -10133,8 +10159,8 @@
     }
   },
   "meta": {
-    "last_run": "2027-01-01T06:43:40Z",
-    "last_success": "2027-01-01T06:43:40Z",
-    "window_hours": 9
+    "last_run": "2027-01-01T19:46:08Z",
+    "last_success": "2027-01-01T19:46:08Z",
+    "window_hours": 15
   }
 }
